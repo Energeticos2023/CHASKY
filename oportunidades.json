@@ -1,47 +1,38 @@
 {
-  "actualizado": "2026-08-18",
-  "hora": "14:00",
+  "actualizado": "2026-09-02",
+  "hora": "15:00",
   "zona": "Callejón de Huaylas y Áncash",
+
   "metodo_encaje": {
     "descripcion": "Cada oportunidad se puntúa sobre 100 sumando siete factores. La puntuación es una guía de priorización, no una garantía.",
     "factores": [
-      {
-        "k": "afinidad",
-        "n": "Afinidad con lo que hace RyC",
-        "max": 20
-      },
-      {
-        "k": "distancia",
-        "n": "Cercanía al Callejón de Huaylas",
-        "max": 15
-      },
-      {
-        "k": "subcontrato",
-        "n": "Vía de entrada realista",
-        "max": 15
-      },
-      {
-        "k": "plazo",
-        "n": "Tiempo restante para actuar",
-        "max": 15
-      },
-      {
-        "k": "requisitos",
-        "n": "Requisitos que puedes acreditar",
-        "max": 15
-      },
-      {
-        "k": "competencia",
-        "n": "Competencia esperada (más alto = menos rivales)",
-        "max": 10
-      },
-      {
-        "k": "monto",
-        "n": "Atractivo económico estimado",
-        "max": 10
-      }
+      { "clave": "afinidad", "nombre": "Afinidad con lo que hace RyC", "maximo": 20 },
+      { "clave": "distancia", "nombre": "Cercanía al Callejón de Huaylas", "maximo": 15 },
+      { "clave": "subcontrato", "nombre": "Vía de entrada realista", "maximo": 15 },
+      { "clave": "plazo", "nombre": "Tiempo restante para actuar", "maximo": 15 },
+      { "clave": "requisitos", "nombre": "Requisitos que puedes acreditar", "maximo": 15 },
+      { "clave": "competencia", "nombre": "Competencia esperada (más alto = menos rivales)", "maximo": 10 },
+      { "clave": "monto", "nombre": "Atractivo económico estimado", "maximo": 10 }
     ]
   },
+
+  "buscadores_oficiales": {
+    "contratos_menores_8uit": "https://prod6.seace.gob.pe/buscador-publico/contrataciones",
+    "contratos_menores_proveedor": "https://prod6.seace.gob.pe/auth-proveedor/",
+    "seace_procedimientos": "https://prod2.seace.gob.pe/seacebus-uiwd-pub/buscadorPublico/buscadorPublico.xhtml",
+    "seace_contratos": "https://prod4.seace.gob.pe/contratos/publico/",
+    "ocds": "https://contratacionesabiertas.oece.gob.pe/",
+    "nota_prod2": "El Buscador Público de prod2 cubre procedimientos de selección de la Ley. Las contrataciones menores o iguales a 8 UIT NO aparecen ahí en ninguna pestaña: devuelve cero por diseño, no por error de filtros. Verificado el 02/09/2026.",
+    "nota_prod6": "Acceso libre, sin usuario ni RNP. Es la fuente de registro: aquí se confirma cada hallazgo y de aquí sale la hora exacta de cierre. Buscar primero por N.º de contrato, que es el identificador limpio; las nomenclaturas traen espacios irregulares que rompen la coincidencia exacta."
+  },
+
+  "reglas_operativas": {
+    "margen": "PerúLicitaciones sella la presentación como «DD/MM/AAAA 00:01», que equivale al inicio del día: un límite 03/09 se presenta en la práctica el 02/09. Resta uno a los días de calendario.",
+    "plazos_relativos": "Los listados muestran «hoy», «1 día más», «2 días» y se contradicen entre cargas de la misma página. Solo la ficha individual trae fecha y hora exactas, y la hora decide.",
+    "verificacion": "Los agregadores descubren, prod6 confirma. Nunca se reporta una fecha límite tomada solo de un listado.",
+    "no_verificable": "Lo que no se pudo abrir y confirmar va a seguimientos, nunca al semáforo."
+  },
+
   "fuentes_citadas": [
     {
       "afirmacion": "El 15,9 % de los ítems convocados por el Estado queda desierto; 27 % sin participantes, 26 % sin ofertas presentadas y 45 % con todas las ofertas rechazadas.",
@@ -67,368 +58,601 @@
       "afirmacion": "Minera Lincuna alista cambios por US$ 135 millones en Huancapetí, Áncash.",
       "fuente": "Diario Gestión",
       "url": "https://gestion.pe/economia/empresas/ancash-los-ocho-cambios-por-us-135-millones-que-alista-minera-lincuna-en-huancapeti-noticia/"
+    },
+    {
+      "afirmacion": "La planta de tratamiento de residuos sólidos de Shecta, Independencia, entraría a licitación de expediente técnico en unos tres meses y medio, con financiamiento por Obras por Impuestos.",
+      "fuente": "Ancash Noticias, 1 de setiembre de 2026",
+      "url": "https://ancashnoticias.com/2026/09/01/ancash-planta-de-tratamiento-de-residuos-solidos-en-shecta-entraria-a-licitacion-en-tres-meses-y-medio"
+    },
+    {
+      "afirmacion": "Deco y Cía S.A.C., ferretería de Jr. Bolognesi 262-B, Huaraz, distribuye termas solares SOLE de 80, 110 y 150 litros con instalación gratuita incluida.",
+      "fuente": "Deco y Cía S.A.C. — web comercial",
+      "url": "https://www.ciadeco.com/pagina/producto.html"
     }
   ],
-  "buscadores_oficiales": {
-    "seace": "https://prod2.seace.gob.pe/seacebus-uiwd-pub/buscadorPublico/buscadorPublico.xhtml",
-    "ocds": "https://contratacionesabiertas.oece.gob.pe/"
-  },
+
   "oportunidades": [
     {
-      "id": "rnr",
-      "titulo": "Supervisión de obra — agua potable y desagüe",
+      "id": "diresa-pat",
+      "titulo": "Mantenimiento preventivo y correctivo de POZOS A TIERRA — Laboratorio de Referencia Regional",
       "oficial": {
-        "entidad": "Municipalidad Distrital de Ranrahirca",
-        "unidad": "No verificada",
-        "nomenclatura": "No publicada en la fuente consultada",
-        "tipo": "Consultoría",
-        "modalidad": "Concurso Público",
-        "provincia": "Yungay",
-        "distrito": "Ranrahirca",
-        "cierra": "2026-09-02",
-        "hora": null,
-        "cui": "2305704",
+        "entidad": "Gobierno Regional de Áncash — Salud (DIRESA Áncash)",
+        "unidad": "Dirección de Laboratorio de Referencia Regional · Laboratorio de Salud Pública",
+        "nomenclatura": "CM-1006-2026-DIRESA -ANCASH",
+        "contrato": "91204",
+        "tipo": "Servicio",
+        "modalidad": "Contratación menor ≤ 8 UIT · invitación abierta · cotizable",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-03",
+        "hora": "10:00",
+        "cui": null,
         "monto": null,
-        "fuente": "PerúContrata",
-        "fuente_url": "https://www.perucontrata.com.pe/licitaciones-peru/ancash/",
-        "verificado": "2026-08-18"
+        "fuente": "OECE — Buscador de contratos menores",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/91204/",
+        "verificado": "2026-09-02"
       },
       "analisis": {
-        "resumen": "Es la única donde entras por la puerta principal, con tu título, sin depender de nadie.",
-        "detalle": "Toda planta de agua potable y desagüe tiene componente electromecánico: bombeo, tableros, arrancadores, protecciones y pozo a tierra. Los equipos de supervisión suelen exigir un especialista electromecánico además del sanitario. Si no calificas como jefe de supervisión, postula como especialista integrante del equipo de un consultor que sí tenga la experiencia en obras de saneamiento.",
-        "rubros": [
-          "consultoria",
-          "electrico"
-        ],
+        "resumen": "El primer pozo a tierra vigente en quince barridos, y está en Huaraz capital. Es literalmente el servicio que ya ejecutaste.",
+        "detalle": "TDR leído completo. Siete actividades: limpieza y lijado de conector, excavación de 3 m × 1 m, llenado con 100 litros, filtración de 2 horas, medición con telurómetro de certificado vigente, protocolo de pruebas, reconexión y pintado. Plazo 15 días desde notificada la orden. Conformidad exige resistencia menor a 5 ohmios. RyC tiene historial exacto: OS 0385-2024 del OSCE Huaraz, OS 279-2021 y OS 216778 de Ucayali. La barrera real no es el colegiado — el TDR dice «No corresponde» en personal clave y formación académica — sino el telurómetro con certificado de calibración vigente.",
+        "rubros": ["Pozo a tierra", "Eléctrico", "Mantenimiento"],
         "via": "directa",
         "certeza": "probable"
       },
       "porverificar": [
-        "Si las bases exigen especialista electromecánico y con qué experiencia mínima",
-        "Valor referencial y plazo de la consultoría",
-        "Si admiten consorcio, que sería tu vía más rápida"
+        "CUÁNTOS POZOS SON: el cuadro dice «1 Global» pero la conformidad habla en plural, «los pozos a tierra». Cambia el precio por tres",
+        "Dirección exacta: el punto 4.4.1 dice Av. Confraternidad Internacional Oeste 1544, el pie de página dice Av. 27 de Noviembre 1544",
+        "Correo de la oficina de abastecimiento para presentación electrónica — no figura en el TDR. Central DIRESA 043-421321",
+        "RIESGO: no hay partida de tratamiento del suelo (bentonita, thorgel, sales). Si el terreno no baja de 5 Ω con agua sola, el costo lo asume el contratista",
+        "CRÍTICO: la OS 0385-2024 del OSCE es del 15/03/2024 y queda FUERA de la ventana de dos años. La única experiencia válida es la OS 216778 del 27/02/2026 (Alpamayo Inversiones). Falta conseguir su constancia de conformidad"
       ],
-      "encaje": {
-        "afinidad": 16,
-        "distancia": 14,
-        "monto": 5,
-        "subcontrato": 15,
-        "competencia": 6,
-        "plazo": 13,
-        "requisitos": 10
-      }
+      "encaje": { "afinidad": 20, "distancia": 15, "monto": 4, "subcontrato": 15, "competencia": 7, "plazo": 4, "requisitos": 12 }
     },
     {
-      "id": "tcp",
-      "titulo": "Cobertura de graderías del estadio municipal",
+      "id": "diresa-solar",
+      "titulo": "Mantenimiento correctivo de refrigeradora de vacunas SOLAR horizontal",
       "oficial": {
-        "entidad": "Municipalidad Distrital de Ticapampa",
+        "entidad": "Gobierno Regional de Áncash — Salud (DIRESA Áncash)",
+        "unidad": "Cadena de frío",
+        "nomenclatura": "CM-1012-2026-DIRESA-ANCASH",
+        "contrato": "91216",
+        "tipo": "Servicio",
+        "modalidad": "Contratación menor ≤ 8 UIT · cotizable",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-03",
+        "hora": "14:00",
+        "cui": null,
+        "monto": null,
+        "fuente": "OECE — Buscador de contratos menores",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/91216/",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "La puerta al parque solar de la red de salud. Vale más el dato que la orden.",
+        "detalle": "Una refrigeradora solar es panel, controlador, banco de baterías y compresor DC: mantenimiento fotovoltaico con otro nombre. Lo importante que revela es que la red de salud de Áncash tiene equipos solares instalados y los mantiene por contrato. Ganar este mantenimiento deja a RyC como proveedor natural del resto del parque y abre la conversación de agua caliente solar en postas y centros de salud de altura.",
+        "rubros": ["Solar", "Fotovoltaico", "Eléctrico", "Mantenimiento"],
+        "via": "directa",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Marca y modelo del equipo, para conseguir repuestos antes de cotizar",
+        "Cuántas refrigeradoras solares tiene la DIRESA en toda la red y dónde están",
+        "Si el mantenimiento cubre el banco de baterías y el controlador o solo el compresor"
+      ],
+      "encaje": { "afinidad": 17, "distancia": 15, "monto": 4, "subcontrato": 15, "competencia": 8, "plazo": 5, "requisitos": 10 }
+    },
+    {
+      "id": "diresa-estab",
+      "titulo": "Mantenimiento correctivo de estabilizador de cadena de frío (equipo P287)",
+      "oficial": {
+        "entidad": "Gobierno Regional de Áncash — Salud (DIRESA Áncash)",
+        "unidad": "Cadena de frío",
+        "nomenclatura": "CM-1015-2026-DIRESA-ANCASH",
+        "contrato": "91196",
+        "tipo": "Servicio",
+        "modalidad": "Contratación menor ≤ 8 UIT · cotizable",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-03",
+        "hora": "14:00",
+        "cui": null,
+        "monto": null,
+        "fuente": "OECE — Buscador de contratos menores",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/91196/",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "Rubro eléctrico puro. Se cotiza en el mismo correo y con la misma visita que el pozo a tierra.",
+        "detalle": "Un estabilizador de tensión es protección eléctrica: diagnóstico de red, medición de tensión y corriente, y verificación de la puesta a tierra del equipo. Misma entidad, mismo canal, misma cuadrilla.",
+        "rubros": ["Eléctrico", "Mantenimiento"],
+        "via": "directa",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Potencia y marca del estabilizador",
+        "Si el correctivo incluye repuestos o solo mano de obra"
+      ],
+      "encaje": { "afinidad": 15, "distancia": 15, "monto": 3, "subcontrato": 15, "competencia": 7, "plazo": 5, "requisitos": 10 }
+    },
+    {
+      "id": "diresa-camara",
+      "titulo": "Mantenimiento integral de cámara frigorífica de vacunas (equipo P-286)",
+      "oficial": {
+        "entidad": "Gobierno Regional de Áncash — Salud (DIRESA Áncash)",
+        "unidad": "Cadena de frío",
+        "nomenclatura": "CM-1014-2026-DIRESA-ANCASH",
+        "contrato": "91218",
+        "tipo": "Servicio",
+        "modalidad": "Contratación menor ≤ 8 UIT · cotizable",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-03",
+        "hora": "14:00",
+        "cui": null,
+        "monto": null,
+        "fuente": "OECE — Buscador de contratos menores",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/91218/",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "Cuarto del mismo paquete. Cotizar los cuatro juntos convierte una orden suelta en proveedor de cabecera de la DIRESA.",
+        "detalle": "El mantenimiento integral de una cámara frigorífica incluye tablero de fuerza, arranque y protección del compresor, y puesta a tierra del equipo. La DIRESA es la entidad con más movimiento de compra menor de todo Áncash y publica en tandas.",
+        "rubros": ["Electromecánico", "Refrigeración", "Mantenimiento"],
+        "via": "directa",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Si «integral» incluye el sistema de refrigeración o solo la parte eléctrica",
+        "Si hace falta técnico en refrigeración certificado en el plantel"
+      ],
+      "encaje": { "afinidad": 12, "distancia": 15, "monto": 4, "subcontrato": 14, "competencia": 6, "plazo": 5, "requisitos": 8 }
+    },
+    {
+      "id": "gantu",
+      "titulo": "Mejoramiento de infraestructura del hotel — plan de negocio CASA GANTU S.A.C.",
+      "oficial": {
+        "entidad": "Gobierno Regional de Áncash",
         "unidad": "No verificada",
-        "nomenclatura": "No publicada en la fuente consultada",
-        "tipo": "Obra",
-        "modalidad": "Licitación Pública Abreviada",
-        "provincia": "Recuay",
-        "distrito": "Ticapampa",
-        "cierra": "2026-08-25",
+        "nomenclatura": "No publicada",
+        "tipo": "Servicio",
+        "modalidad": "No verificada",
+        "provincia": "Huari",
+        "distrito": "Chavín de Huántar",
+        "cierra": "2026-09-03",
         "hora": null,
-        "cui": "2727791",
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash.html",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "La mejor puerta que ha tenido YACUSOL, y es el último día. El dueño ya tiene el dinero: no hay que convencerlo de invertir, solo de en qué gastarlo.",
+        "detalle": "Hostal Casa Gantu, Plaza de Armas, Jr. Huayna Cápac 135, Chavín de Huántar. Teléfono 996 676 439, correo vladimirgantu@gmail.com. Su web publica café, jardín, WiFi y galería, pero NO menciona agua caliente. Chavín está a 3 150 msnm y un hospedaje ahí paga GLP los doce meses. Jugada doble: llamar y ofrecer la partida de ACS solar dentro de la mejora ya financiada por el GORE, que no depende de ganar nada; y en paralelo identificar al postor para ofrecerle la partida de ACS y eléctrica como subcontrato.",
+        "rubros": ["YACUSOL", "Termas solares", "Eléctrico"],
+        "via": "directa",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Qué partidas cubre exactamente el plan de negocio financiado por el GORE",
+        "Si el hostal ya tiene sistema de agua caliente y de qué tipo",
+        "Cuántas habitaciones tiene, para dimensionar entre 300 y 400 litros"
+      ],
+      "encaje": { "afinidad": 18, "distancia": 6, "monto": 8, "subcontrato": 14, "competencia": 9, "plazo": 4, "requisitos": 13 }
+    },
+    {
+      "id": "mph-agua",
+      "titulo": "Mantenimiento del sistema de agua potable",
+      "oficial": {
+        "entidad": "Municipalidad Provincial de Huaraz",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Servicio",
+        "modalidad": "No verificada",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-03",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/2.html",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "Uno de los dos únicos procesos del Callejón donde entras como titular, sin consorcio.",
+        "detalle": "Todo mantenimiento de sistema de agua potable arrastra tablero de bombeo, arranque, protección de motores y puesta a tierra de caseta: partida electromecánica pura dentro de un objeto de servicio.",
+        "rubros": ["Eléctrico", "Electromecánico", "Mantenimiento"],
+        "via": "directa",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Si el alcance incluye la parte electromecánica o solo la hidráulica",
+        "Valor referencial y plazo",
+        "Requisitos de experiencia exigidos"
+      ],
+      "encaje": { "afinidad": 14, "distancia": 15, "monto": 6, "subcontrato": 15, "competencia": 5, "plazo": 4, "requisitos": 10 }
+    },
+    {
+      "id": "recuay-of",
+      "titulo": "Construcción de oficina administrativa",
+      "oficial": {
+        "entidad": "Municipalidad Provincial de Recuay",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Obra",
+        "modalidad": "No verificada",
+        "provincia": "Recuay",
+        "distrito": "Recuay",
+        "cierra": "2026-09-03",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/2.html",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "Recuay sigue siendo la provincia del Callejón sin competencia eléctrica local instalada. El mejor terreno de entrada del departamento.",
+        "detalle": "Edificación nueva completa: instalaciones interiores, tablero general, luminarias, luces de emergencia y pozo a tierra. Segundo de los dos procesos del Callejón donde RyC puede entrar como titular.",
+        "rubros": ["Eléctrico", "Instalaciones", "Pozo a tierra"],
+        "via": "directa",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Si el expediente separa la partida eléctrica o va todo en un solo paquete",
+        "Valor referencial",
+        "Quiénes se registraron como participantes"
+      ],
+      "encaje": { "afinidad": 13, "distancia": 14, "monto": 7, "subcontrato": 12, "competencia": 9, "plazo": 4, "requisitos": 9 }
+    },
+    {
+      "id": "colquioc",
+      "titulo": "Mantenimiento del sistema de transmisión de la planta de tratamiento de residuos sólidos",
+      "oficial": {
+        "entidad": "Municipalidad Distrital de Colquioc",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Servicio",
+        "modalidad": "No verificada",
+        "provincia": "Bolognesi",
+        "distrito": "Colquioc",
+        "cierra": "2026-09-03",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/1.html",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "Electromecánico puro y ejecutable sin consorcio. Poca competencia por estar en Bolognesi.",
+        "detalle": "Un sistema de transmisión de planta de residuos son fajas, motores, reductores, tableros de fuerza, arranques y protecciones. Es de los objetos más afines del mes, aunque queda fuera del Callejón.",
+        "rubros": ["Electromecánico", "Eléctrico", "Mantenimiento"],
+        "via": "directa",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Alcance exacto: ¿motores y tableros o solo la parte mecánica?",
+        "Valor referencial",
+        "Si exigen experiencia específica en plantas de residuos"
+      ],
+      "encaje": { "afinidad": 16, "distancia": 5, "monto": 6, "subcontrato": 13, "competencia": 7, "plazo": 4, "requisitos": 10 }
+    },
+    {
+      "id": "pacifico-quirofano",
+      "titulo": "Sala de emergencia, quirófano y equipamiento",
+      "oficial": {
+        "entidad": "Gobierno Regional de Áncash — Sub Región Pacífico",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Bien",
+        "modalidad": "No verificada",
+        "provincia": "Santa",
+        "distrito": "No verificado",
+        "cierra": "2026-09-04",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/2.html",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "Un quirófano exige lo más exigente del rubro, y ningún proveedor de equipamiento médico lo ejecuta: lo subcontrata.",
+        "detalle": "Grupo electrógeno de respaldo, tablero de aislamiento de sala (sistema IT médico), UPS y pozo a tierra de baja impedancia con protocolo de medición certificado. La vía es llegar a los postores de equipamiento antes de que cierren su propuesta.",
+        "rubros": ["Eléctrico", "Pozo a tierra", "Grupo electrógeno", "UPS"],
+        "via": "subcontrato",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Lista de participantes registrados",
+        "Si el expediente separa la partida de instalaciones eléctricas del equipamiento",
+        "Si exigen certificación en sistemas IT médicos"
+      ],
+      "encaje": { "afinidad": 17, "distancia": 4, "monto": 9, "subcontrato": 13, "competencia": 5, "plazo": 6, "requisitos": 8 }
+    },
+    {
+      "id": "riberas-sup",
+      "titulo": "Supervisión de obra de protección en riberas del río",
+      "oficial": {
+        "entidad": "Gobierno Regional de Áncash",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Consultoría",
+        "modalidad": "Concurso Público Abreviado",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-06",
+        "hora": null,
+        "cui": null,
         "monto": null,
         "fuente": "PerúContrata",
         "fuente_url": "https://www.perucontrata.com.pe/licitaciones-peru/ancash/",
-        "verificado": "2026-08-18"
+        "verificado": "2026-09-02"
       },
       "analisis": {
-        "resumen": "Distrito chico en Recuay, poca competencia. Ve por el subcontrato eléctrico con el que gane.",
-        "detalle": "Una cobertura de graderías normalmente trae iluminación deportiva, tablero de fuerza y protección contra descargas atmosféricas, además del pozo a tierra correspondiente. Ojo: esto es una inferencia por el tipo de obra, no está confirmado en el expediente. Ticapampa es un distrito pequeño donde el trato directo funciona mejor que el papeleo.",
-        "rubros": [
-          "electrico",
-          "mantenimiento"
-        ],
-        "via": "subcontrato",
+        "resumen": "La vía de consultoría más cercana a casa del tramo ámbar. Publicada el 27/08 y todavía ausente del registro de PerúLicitaciones.",
+        "detalle": "Admite a un IME colegiado como especialista en instalaciones electromecánicas dentro del plantel, en consorcio con un consultor que aporte la experiencia civil principal. Diez días desde publicación es plazo holgado para armar propuesta.",
+        "rubros": ["Consultoría", "Supervisión", "Electromecánico"],
+        "via": "directa",
         "certeza": "hipotesis"
       },
       "porverificar": [
-        "Si el expediente técnico incluye partidas de iluminación y pozo a tierra, o solo la estructura",
-        "Quiénes se registraron como participantes",
-        "Valor referencial de la obra"
+        "Si las bases exigen especialista electromecánico en el plantel y con qué experiencia mínima",
+        "Si admiten consorcio",
+        "Valor referencial y plazo de la consultoría"
       ],
-      "encaje": {
-        "afinidad": 14,
-        "distancia": 15,
-        "monto": 5,
-        "subcontrato": 13,
-        "competencia": 8,
-        "plazo": 10,
-        "requisitos": 12
-      }
+      "encaje": { "afinidad": 12, "distancia": 15, "monto": 7, "subcontrato": 10, "competencia": 5, "plazo": 8, "requisitos": 7 }
     },
     {
-      "id": "crz",
-      "titulo": "Movilidad urbana — Jr. La Esperanza, Jr. Señor de Chaucayán y Av. Machapay",
+      "id": "uns-lab",
+      "titulo": "Expediente técnico y ejecución — laboratorios de Estudios Generales",
       "oficial": {
-        "entidad": "Gobierno Regional de Áncash",
-        "unidad": "DRTC — Dirección Regional de Transportes y Comunicaciones",
-        "nomenclatura": "LP-SM-2-2026-GRA/GRI/DRTC/C-1",
+        "entidad": "Universidad Nacional del Santa",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
         "tipo": "Obra",
-        "modalidad": "Licitación Pública",
-        "provincia": "Carhuaz",
-        "distrito": "Carhuaz",
-        "cierra": "2026-08-20",
+        "modalidad": "No verificada",
+        "provincia": "Santa",
+        "distrito": "No verificado",
+        "cierra": "2026-09-11",
         "hora": null,
         "cui": null,
         "monto": null,
         "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash.html",
-        "verificado": "2026-08-18"
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/2.html",
+        "verificado": "2026-09-02"
       },
       "analisis": {
-        "resumen": "Está en Carhuaz, tu zona, pero cierra en dos días. Si vas, es hoy.",
-        "detalle": "Las obras de movilidad urbana suelen incluir alumbrado público, reubicación de postes y a veces semaforización. El GORE Áncash ya conoce a RyC por trabajos anteriores. Como el plazo está encima, la vía realista no es postular sino ubicar a los postores registrados y ofrecerles el paquete eléctrico para su propuesta.",
-        "rubros": [
-          "electrico",
-          "alumbrado"
-        ],
+        "resumen": "El paquete completo de RyC en un solo objeto: expediente y ejecución a la vez.",
+        "detalle": "Laboratorios universitarios exigen puesta a tierra de baja impedancia, tableros, grupo electrógeno y detección de incendio. Que incluya el expediente técnico permite entrar desde el diseño, que es donde se define la partida eléctrica.",
+        "rubros": ["Eléctrico", "Pozo a tierra", "Grupo electrógeno", "Contra incendio", "Consultoría"],
         "via": "subcontrato",
         "certeza": "hipotesis"
       },
       "porverificar": [
-        "Si el expediente incluye partidas de alumbrado público o solo pavimento y veredas",
-        "Lista de participantes registrados en el SEACE",
-        "Valor referencial"
+        "Valor referencial y si el expediente y la ejecución van en un solo contrato",
+        "Requisitos de experiencia para el plantel de especialistas",
+        "Si admiten consorcio"
       ],
-      "encaje": {
-        "afinidad": 15,
-        "distancia": 15,
-        "monto": 6,
-        "subcontrato": 13,
-        "competencia": 4,
-        "plazo": 4,
-        "requisitos": 11
-      }
+      "encaje": { "afinidad": 18, "distancia": 4, "monto": 9, "subcontrato": 12, "competencia": 4, "plazo": 11, "requisitos": 7 }
     },
     {
-      "id": "pch",
-      "titulo": "Espacios públicos urbanos — Pichiu San Pedro",
+      "id": "unasam-asc",
+      "titulo": "Dos ascensores — Centro de Telemática y Centro Preuniversitario",
+      "oficial": {
+        "entidad": "Universidad Nacional Santiago Antúnez de Mayolo",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Bien",
+        "modalidad": "No verificada",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-14",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/2.html",
+        "verificado": "2026-09-02"
+      },
+      "analisis": {
+        "resumen": "El proveedor de ascensores casi nunca tiene RNP local ni cuadrilla eléctrica en Huaraz. Ahí entras tú.",
+        "detalle": "Un ascensor exige tablero de fuerza, acometida dedicada y pozo a tierra certificado con protocolo de medición. Con doce días hay tiempo real de llegar a los postores antes de que armen su propuesta.",
+        "rubros": ["Eléctrico", "Pozo a tierra", "Tablero"],
+        "via": "subcontrato",
+        "certeza": "probable"
+      },
+      "porverificar": [
+        "Quiénes son los proveedores de ascensores que suelen postular a la UNASAM",
+        "Si el suministro incluye las obras eléctricas o las deja al contratante",
+        "Lista de participantes registrados"
+      ],
+      "encaje": { "afinidad": 13, "distancia": 15, "monto": 6, "subcontrato": 12, "competencia": 7, "plazo": 12, "requisitos": 9 }
+    },
+    {
+      "id": "sm-planta",
+      "titulo": "Remodelación de la planta de valorización de residuos — La Merced de Gaucho",
       "oficial": {
         "entidad": "Municipalidad Distrital de San Marcos",
         "unidad": "No verificada",
-        "nomenclatura": "No publicada en la fuente consultada",
+        "nomenclatura": "No publicada",
         "tipo": "Obra",
-        "modalidad": "Licitación Pública Abreviada",
+        "modalidad": "No verificada",
         "provincia": "Huari",
         "distrito": "San Marcos",
-        "cierra": "2026-08-19",
-        "hora": null,
-        "cui": "2677790",
-        "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash.html",
-        "verificado": "2026-08-18"
-      },
-      "analisis": {
-        "resumen": "Cierra mañana. Más que postular, sirve para entrar a la lista de proveedores de San Marcos.",
-        "detalle": "San Marcos concentra el canon de Antamina y es de los distritos con más presupuesto de Áncash: contrata seguido y paga. Los proyectos de espacios públicos suelen llevar alumbrado ornamental y tableros, aunque eso depende del expediente. Aunque no llegues a esta convocatoria, la visita a su área de infraestructura vale por sí sola.",
-        "rubros": [
-          "electrico",
-          "alumbrado"
-        ],
-        "via": "subcontrato",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Si el expediente contempla alumbrado ornamental",
-        "Cómo inscribirse en su registro de proveedores",
-        "Qué obras tienen programadas para el resto del año"
-      ],
-      "encaje": {
-        "afinidad": 11,
-        "distancia": 7,
-        "monto": 6,
-        "subcontrato": 11,
-        "competencia": 7,
-        "plazo": 2,
-        "requisitos": 10
-      }
-    },
-    {
-      "id": "bcv",
-      "titulo": "Mantenimiento correctivo de bocatoma — barraje móvil La Víbora",
-      "oficial": {
-        "entidad": "Gobierno Regional de Áncash",
-        "unidad": "Proyecto Especial CHINECAS",
-        "nomenclatura": "CP SER-SM-3-2026-GRA-PE.CHINECAS-1",
-        "tipo": "Servicio",
-        "modalidad": "Concurso Público",
-        "provincia": "Santa",
-        "distrito": "No verificado",
-        "cierra": "2026-08-21",
+        "cierra": "2026-09-23",
         "hora": null,
         "cui": null,
         "monto": null,
         "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash.html",
-        "verificado": "2026-08-18"
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/1.html",
+        "verificado": "2026-09-02"
       },
       "analisis": {
-        "resumen": "Un barraje móvil tiene compuertas motorizadas. Pregunta si el alcance incluye lo electromecánico.",
-        "detalle": "Los barrajes móviles operan con compuertas accionadas por motores, con tableros de mando, protecciones y puesta a tierra. Si el alcance del servicio incluye esa parte, es trabajo tuyo directo. Si el alcance es solo obra civil, queda como adicional que puedes ofrecer al ganador. Está en la zona de Chimbote, fuera del Callejón de Huaylas.",
-        "rubros": [
-          "electrico",
-          "mantenimiento"
-        ],
+        "resumen": "El proceso con mayor densidad electromecánica del mes. Con 21 días hay tiempo real de armar consorcio.",
+        "detalle": "Fajas transportadoras, motores, tableros de fuerza, arranques, protecciones y puesta a tierra de estructuras y equipos. Es el único proceso donde RyC aportaría el 100 % de la partida electromecánica. Sirve además de credencial directa para la futura planta de Shecta, en Independencia, que entra a licitación de expediente en unos tres meses y medio.",
+        "rubros": ["Electromecánico", "Eléctrico", "Pozo a tierra", "Tablero"],
         "via": "subcontrato",
-        "certeza": "hipotesis"
+        "certeza": "probable"
       },
       "porverificar": [
-        "Alcance exacto del servicio: ¿incluye compuertas y tableros?",
-        "Valor referencial",
-        "Si CHINECAS admite subcontratación"
+        "Valor referencial y desagregado de la partida electromecánica",
+        "Socio civil disponible para consorcio",
+        "Requisitos de experiencia en obras similares"
       ],
-      "encaje": {
-        "afinidad": 10,
-        "distancia": 5,
-        "monto": 6,
-        "subcontrato": 10,
-        "competencia": 6,
-        "plazo": 6,
-        "requisitos": 10
-      }
+      "encaje": { "afinidad": 18, "distancia": 6, "monto": 9, "subcontrato": 13, "competencia": 6, "plazo": 14, "requisitos": 8 }
     },
     {
-      "id": "drn",
-      "titulo": "Mantenimiento del Dren Cascajal, Km 0+000 al Km 4+000",
+      "id": "unasam-rfid",
+      "titulo": "Equipamiento RFID y equipos de laboratorio — Biblioteca Central",
       "oficial": {
-        "entidad": "Gobierno Regional de Áncash",
-        "unidad": "Proyecto Especial CHINECAS",
-        "nomenclatura": "CP SER-SM-4-2026-P.E.CHINECAS-C-1",
-        "tipo": "Servicio",
-        "modalidad": "Concurso Público",
-        "provincia": "Santa",
-        "distrito": "Chimbote",
-        "cierra": "2026-08-26",
+        "entidad": "Universidad Nacional Santiago Antúnez de Mayolo",
+        "unidad": "Biblioteca Central",
+        "nomenclatura": "No publicada",
+        "tipo": "Bien",
+        "modalidad": "Licitación Pública",
+        "provincia": "Huaraz",
+        "distrito": "Huaraz",
+        "cierra": "2026-09-28",
         "hora": null,
         "cui": null,
         "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash.html",
-        "verificado": "2026-08-18"
+        "fuente": "PerúContrata",
+        "fuente_url": "https://www.perucontrata.com.pe/licitaciones-peru/ancash/",
+        "verificado": "2026-09-02"
       },
       "analisis": {
-        "resumen": "Rubro hidráulico, poco tuyo. Vale por el contacto con CHINECAS, no por el trabajo.",
-        "detalle": "Limpieza y mantenimiento de un dren: movimiento de tierras y maquinaria, sin componente eléctrico relevante. Lo único aprovechable sería la electricidad provisional de obra o un grupo electrógeno, que es marginal. Lo incluyo porque pediste ver todo sin filtrar por rubro y porque CHINECAS es una unidad ejecutora que contrata seguido en Áncash.",
-        "rubros": [
-          "mantenimiento"
-        ],
+        "resumen": "El plazo más holgado del barrido: 26 días para llegar a los postores antes de que cierren su propuesta.",
+        "detalle": "Un sistema RFID de biblioteca es electrónica sensible en red: exige acometida dedicada, UPS, canalización y pozo a tierra certificado con protocolo de medición para proteger arcos, lectores y servidor. El proveedor de RFID es casi siempre limeño y no tiene cuadrilla eléctrica en Huaraz.",
+        "rubros": ["Eléctrico", "Pozo a tierra", "UPS", "Acometida"],
         "via": "subcontrato",
-        "certeza": "hipotesis"
+        "certeza": "probable"
       },
       "porverificar": [
-        "Si requieren energía provisional o grupo electrógeno en obra",
-        "Qué otros servicios tiene CHINECAS programados este año"
+        "Qué proveedores de RFID operan en Perú y cuáles suelen postular a universidades",
+        "Si las bases exigen obras eléctricas dentro del suministro",
+        "Valor referencial"
       ],
-      "encaje": {
-        "afinidad": 5,
-        "distancia": 5,
-        "monto": 6,
-        "subcontrato": 8,
-        "competencia": 6,
-        "plazo": 11,
-        "requisitos": 9
-      }
+      "encaje": { "afinidad": 13, "distancia": 15, "monto": 7, "subcontrato": 13, "competencia": 7, "plazo": 15, "requisitos": 9 }
     }
   ],
+
   "permanentes": [
     {
-      "titulo": "Registrarte en SICOES como empresa supervisora",
-      "entidad": "Osinergmin",
-      "porque": "Osinergmin no compra materiales: compra ingeniería. Contrata terceros para supervisar instalaciones eléctricas, grifos, hidrocarburos y unidades mineras. Áncash tiene 94 unidades mineras y decenas de grifos que supervisar. Un Ingeniero Mecánico Electricista colegiado con RUC y experiencia acreditada es exactamente el perfil. Te registras una vez y quedas habilitado a contratos recurrentes de honorarios, sin comprar equipos ni mover cuadrilla.",
+      "titulo": "Quedar en el padrón de proveedores de la DIRESA Áncash",
+      "entidad": "Gobierno Regional de Áncash — Salud",
       "prioridad": 1,
+      "fundamentacion": "Demostrado con datos el 01 y 02 de setiembre: la DIRESA no es un comprador ocasional. Mantiene por contrato sus pozos a tierra, sus estabilizadores de tensión, sus cámaras frigoríficas y sus equipos solares de cadena de frío, y publica en tandas por el canal de menores a 8 UIT. Es un cliente recurrente en Huaraz capital, no una oportunidad suelta. Cotizar aunque el plazo esté justo, y pedir por Mesa de Partes el requerimiento y el resultado de cada proceso para quedar registrado ante el área usuaria.",
+      "url": "https://prod6.seace.gob.pe/buscador-publico/contrataciones"
+    },
+    {
+      "titulo": "Registrarse en SICOES como empresa supervisora",
+      "entidad": "Osinergmin",
+      "prioridad": 2,
+      "fundamentacion": "Osinergmin no compra materiales: compra ingeniería. Contrata terceros para supervisar instalaciones eléctricas, grifos, hidrocarburos y unidades mineras. Áncash tiene 94 unidades mineras. Un Ingeniero Mecánico Electricista colegiado con RUC es exactamente el perfil. Te registras una vez y quedas habilitado a contratos recurrentes de honorarios.",
       "url": "https://www.gob.pe/41294-acceder-al-sistema-de-registro-y-contratacion-de-empresas-supervisoras-sicoes"
     },
     {
       "titulo": "Electrificación rural del MINEM — más de S/ 1 159 millones en 2026",
       "entidad": "MINEM · Dirección General de Electrificación Rural",
-      "porque": "El MINEM anunció convocar en 2026 proyectos de electrificación rural por más de S/ 1 159 millones para 4 300 localidades, y Áncash figura entre las regiones objetivo declaradas, con S/ 473 millones solo en proyectos integrales. Obras, expedientes técnicos, supervisión y sistemas fotovoltaicos aislados. Revisa el portal cada semana.",
-      "prioridad": 2,
+      "prioridad": 3,
+      "fundamentacion": "El MINEM anunció convocar en 2026 proyectos de electrificación rural para 4 300 localidades. Áncash figura entre las regiones objetivo con S/ 473 millones en proyectos integrales. Obras, expedientes técnicos, supervisión y sistemas fotovoltaicos aislados. Revisa el portal cada semana.",
       "url": "https://dger.minem.gob.pe/index2.html"
     },
     {
       "titulo": "Activar tus alertas del SEACE por rubro",
       "entidad": "RNP · OECE",
-      "porque": "Con tu Registro Nacional de Proveedores activo puedes suscribirte a notificaciones por rubro y departamento. Te llegan al correo apenas se publica la convocatoria. Es gratis, es oficial y te pone entre los primeros. Configúralo para servicios eléctricos, bienes de energía solar y consultoría.",
-      "prioridad": 3,
+      "prioridad": 4,
+      "fundamentacion": "Con tu Registro Nacional de Proveedores activo puedes suscribirte a notificaciones por rubro y departamento. Te llegan al correo apenas se publica la convocatoria. Es gratis, oficial y te pone entre los primeros. Configúralo para servicios eléctricos, bienes de energía solar y consultoría.",
       "url": "https://prod6.seace.gob.pe/auth-proveedor/"
     },
     {
-      "titulo": "Homologarte como proveedor de Antamina",
+      "titulo": "Homologarse como proveedor de Antamina",
       "entidad": "Compañía Minera Antamina",
-      "porque": "La mina más grande de Áncash, en San Marcos. Servicios eléctricos, mantenimiento y pozos a tierra en campamentos e instalaciones auxiliares. El trámite de homologación es lento, así que conviene empezarlo ahora aunque no tengas un requerimiento a la vista.",
-      "prioridad": 4,
+      "prioridad": 5,
+      "fundamentacion": "La mina más grande de Áncash, en San Marcos. Servicios eléctricos, mantenimiento y pozos a tierra en campamentos. El trámite de homologación es lento, así que conviene empezarlo ahora aunque no tengas un requerimiento inmediato. Norcobre, en cambio, no publica portal: ahí la vía es el correo corporativo y la llamada al (01) 680-6094.",
       "url": "https://portalproveedores.asip.antamina.com/"
     },
     {
-      "titulo": "Meter las termas YACUSOL al Catálogo Electrónico de Acuerdo Marco",
+      "titulo": "Meter YACUSOL al Catálogo Electrónico de Acuerdo Marco",
       "entidad": "PERÚ COMPRAS",
-      "porque": "De todo lo que hay en esta lista, es la palanca de mayor impacto para la marca. Si YACUSOL entra al catálogo de Acuerdo Marco, las entidades del Estado te compran por orden directa, sin licitación y sin competir. Dejas de perseguir convocatorias y las compras llegan solas. Trámite de una vez, retorno permanente.",
-      "prioridad": 5,
+      "prioridad": 6,
+      "fundamentacion": "De todo lo que hay en esta lista, es la palanca de mayor impacto para la marca. Si YACUSOL entra al catálogo de Acuerdo Marco, las entidades del Estado te compran por orden directa, sin licitación y sin competir. Trámite de una vez, retorno permanente.",
       "url": "https://www.gob.pe/perucompras"
     },
     {
       "titulo": "Visitar las 15 municipalidades con más presupuesto del radio",
       "entidad": "51 municipalidades del Callejón de Huaylas",
-      "porque": "En una municipalidad distrital quien decide qué se compra es el ingeniero de la Gerencia de Infraestructura, no logística. Una visita con la ficha técnica de YACUSOL y una propuesta de mantenimiento preventivo de pozos a tierra puede convertirse en el requerimiento del próximo trimestre, redactado con tus especificaciones. Una ruta de dos semanas cubre las 15 más presupuestadas.",
-      "prioridad": 6,
+      "prioridad": 7,
+      "fundamentacion": "En una municipalidad distrital quien decide qué se compra es el ingeniero de la Gerencia de Infraestructura. Una visita con la ficha técnica de YACUSOL y una propuesta de mantenimiento preventivo de pozos a tierra puede convertirse en el requerimiento del próximo trimestre. Una ruta de dos semanas cubre las 15 más presupuestadas. Prioridad inmediata: Mesa de Partes de Independencia, para preguntar por la planta de residuos de Shecta y por las 42 luminarias fotovoltaicas de Unchus, Huauyahuillca, Shecta y la I.E. 86889 de Llupa.",
       "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx"
     }
   ],
+
   "desiertos": {
-    "porque_importa": "El MEF estudió el fenómeno: el 15.9 % de todos los ítems convocados por el Estado queda desierto. De esos, el 27 % no tuvo ni un solo proveedor registrado y el 26 % tuvo registrados que no presentaron oferta. Es decir, en más de la mitad de los desiertos la entidad no compitió contra nadie: simplemente nadie apareció. Y el 45 % restante se declaró desierto porque todas las ofertas fueron rechazadas, en su mayoría por no acreditar bien los Requerimientos Técnicos Mínimos. Ahí está tu ventaja: no ganas por precio, ganas por presentar el expediente completo y bien documentado.",
-    "que_pasa_despues": "Declarar desierto no cancela la necesidad. La entidad tiene el presupuesto comprometido y la obligación de contratar. Puede volver a convocar, redefinir el requerimiento, ajustar el valor referencial o, tras desiertos sucesivos, pasar a un procedimiento no competitivo o a contratación directa justificada. En ese punto la entidad busca proveedor activamente en lugar de esperar postores.",
-    "jugada": "Cuando detectes un desierto, no esperes la nueva convocatoria. Llama al Órgano Encargado de las Contrataciones de la entidad, preséntate como proveedor del rubro y pregunta dos cosas: cuándo relanzan y por qué se cayó la primera vez. Si fue por falta de postores, tienes el campo libre. Si fue porque rechazaron las ofertas, pide ver los requisitos que nadie cumplió: casi siempre son de documentación, no de capacidad técnica.",
+    "porque_importa": "El MEF estudió el fenómeno: el 15.9 % de todos los ítems convocados queda desierto. De esos, 27 % no tuvo ni un proveedor registrado y 26 % tuvo registrados que no presentaron oferta. En más de la mitad de los desiertos la entidad no compitió contra nadie. El 45 % restante se declaró desierto porque todas las ofertas fueron rechazadas, en su mayoría por no acreditar los Requerimientos Técnicos Mínimos. Tu ventaja: ganas por presentar el expediente completo y bien documentado.",
+    "que_pasa_despues": "Declarar desierto no cancela la necesidad. La entidad tiene el presupuesto comprometido y la obligación de contratar. Puede volver a convocar, redefinir el requerimiento, ajustar el valor referencial o pasar a contratación directa justificada. En ese punto la entidad busca proveedor activamente.",
+    "jugada": "Cuando detectes un desierto, no esperes la nueva convocatoria. Llama al Órgano Encargado de las Contrataciones, preséntate como proveedor y pregunta: cuándo relanzan y por qué se cayó. Si fue por falta de postores, tienes el campo libre. Si fue porque rechazaron ofertas, pide ver los requisitos que nadie cumplió: casi siempre son de documentación, no de capacidad técnica.",
     "candidatas": [
       {
-        "titulo": "Mantenimiento de la infraestructura del Centro Cívico de San Marcos",
-        "entidad": "Municipalidad Distrital de San Marcos",
-        "lugar": "San Marcos, Huari",
-        "cerro": "2026-08-18",
-        "senal": "Servicio de mantenimiento en distrito alejado, plazo corto. Los mantenimientos de infraestructura en distritos de sierra son de los que más quedan desiertos porque las empresas de Lima no viajan.",
-        "url": "https://www.perulicitaciones.com/departamento/ancash.html"
+        "titulo": "Atención de emergencia ante pérdida de vía",
+        "entidad": "Municipalidad Provincial de Carhuaz",
+        "lugar": "Carhuaz, Carhuaz",
+        "cierra": "2026-09-02",
+        "senal": "Servicio de emergencia con plazo cortísimo en provincia del Callejón. Carhuaz entró al radar recién el 01/09 y no tiene proveedores habituales mapeados. Llamar el 03/09 para preguntar si hubo postores.",
+        "url": "https://www.perulicitaciones.com/departamento/ancash/2.html"
       },
       {
-        "titulo": "Creación de servicios de protección en riberas del río Mosna",
-        "entidad": "Municipalidad Distrital de San Marcos",
-        "lugar": "San Marcos, Huari",
-        "cerro": "2026-08-18",
-        "senal": "Obra en zona rural de Huari. Si quedó desierta, San Marcos tiene canon de Antamina y presupuesto asegurado: la relanzan sí o sí.",
-        "url": "https://www.perulicitaciones.com/departamento/ancash.html"
+        "titulo": "Local comunal multiuso — Pisha",
+        "entidad": "Municipalidad Distrital de Pamparomás",
+        "lugar": "Pamparomás, Huaylas",
+        "cierra": "2026-09-02",
+        "senal": "Obra en distrito alejado de Huaylas. Las empresas de Lima no viajan a Pamparomás. Lleva instalaciones eléctricas completas y pozo a tierra.",
+        "url": "https://www.perulicitaciones.com/departamento/ancash/1.html"
       },
       {
-        "titulo": "Mejoramiento de espacios públicos urbanos — Pichiu San Pedro",
-        "entidad": "Municipalidad Distrital de San Marcos",
-        "lugar": "San Marcos, Huari",
-        "cerro": "2026-08-19",
-        "senal": "Centro poblado pequeño, Licitación Pública Abreviada. Vale llamar el 20 de agosto para preguntar si hubo postores.",
-        "url": "https://www.perulicitaciones.com/departamento/ancash.html"
+        "titulo": "Cerco perimétrico y pórtico — I.E. 86359",
+        "entidad": "Municipalidad Distrital de Huacchis",
+        "lugar": "Huacchis, Huari",
+        "cierra": "2026-09-02",
+        "senal": "Obra escolar pequeña en distrito rural de Huari. Candidata clásica a desierto por falta de postores.",
+        "url": "https://www.perulicitaciones.com/departamento/ancash/2.html"
+      },
+      {
+        "titulo": "Pavimentación de calzada, Jr. San Martín",
+        "entidad": "Municipalidad Distrital de Huata",
+        "lugar": "Huata, Huaylas",
+        "cierra": "2026-09-02",
+        "senal": "Distrito chico de Huaylas, obra de transitabilidad urbana con alumbrado de vía. Vale la llamada del 03/09.",
+        "url": "https://www.perulicitaciones.com/departamento/ancash/1.html"
       }
     ],
     "donde_cazarlos": [
       {
-        "nombre": "SEACE — Buscador Público, filtro Estado: Desierto",
-        "detalle": "La fuente oficial. En el buscador elige Departamento: Áncash y en Estado marca Desierto.",
+        "titulo": "SEACE — Buscador Público, filtro Estado: Desierto",
+        "detalle": "La fuente oficial para procedimientos de selección. Elige Departamento: Áncash y en Estado marca Desierto. Ojo: aquí NO aparecen las contrataciones menores a 8 UIT.",
         "url": "https://prod2.seace.gob.pe/seacebus-uiwd-pub/buscadorPublico/buscadorPublico.xhtml"
       },
       {
-        "nombre": "LicitacionesPerú — fase Desierto",
-        "detalle": "Muestra los procesos con el sello «Desierto — nadie ganó». Cambia el departamento en el filtro de la página.",
+        "titulo": "OECE — Buscador de contratos menores",
+        "detalle": "Para los procesos de 8 UIT que quedaron sin cotizaciones. Acceso libre, sin usuario ni RNP.",
+        "url": "https://prod6.seace.gob.pe/buscador-publico/contrataciones"
+      },
+      {
+        "titulo": "LicitacionesPerú — fase Desierto",
+        "detalle": "Muestra los procesos con el sello «Desierto — nadie ganó». Cambia el departamento en el filtro.",
         "url": "https://licitacionesperu.pe/licitaciones/?phase=Desierto&year=2026&sort=published_at+DESC"
       },
       {
-        "nombre": "PerúLicitaciones — Áncash",
+        "titulo": "PerúLicitaciones — Áncash",
         "detalle": "Revisa el estado de cada proceso; los que no adjudicaron vuelven a salir.",
         "url": "https://www.perulicitaciones.com/departamento/ancash.html"
       },
       {
-        "nombre": "Búsqueda abierta de desiertos en Áncash",
+        "titulo": "Búsqueda abierta de desiertos en Áncash",
         "detalle": "Rastreo en Google de declaratorias de desierto y segundas convocatorias del último mes.",
         "url": "https://www.google.com/search?q=%28%22declarado+desierto%22+OR+%22declara+desierto%22+OR+%22segunda+convocatoria%22%29+%28%22Ancash%22+OR+%22Huaraz%22+OR+%22Carhuaz%22+OR+%22Yungay%22+OR+%22Caraz%22+OR+%22Recuay%22+OR+%22Huari%22%29+2026&tbs=qdr:m"
       }

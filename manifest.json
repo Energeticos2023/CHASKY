@@ -1,18 +1,36 @@
 {
   "name": "CHASKI — Radar de oportunidades",
   "short_name": "CHASKI",
-  "description": "Oportunidades de negocio en electricidad, energía solar, pozos a tierra y mantenimiento en el Callejón de Huaylas, Áncash.",
+  "description": "Radar de licitaciones y oportunidades del sector eléctrico, solar y de mantenimiento en el Callejón de Huaylas y Áncash. RyC Contratistas Generales SAC · YACUSOL.",
+  "lang": "es-PE",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
+  "id": "/CHASKY/",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
   "background_color": "#0e1116",
   "theme_color": "#0e1116",
-  "lang": "es-PE",
-  "categories": ["business", "productivity"],
+  "categories": ["business", "productivity", "utilities"],
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
