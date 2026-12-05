@@ -13,9 +13,16 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import * as cheerio from 'cheerio';
+import {pathToFileURL} from 'node:url';
+import {parseMenor} from './parse-menor.mjs';
+import {fechaPeru,fechaValida,normalizar,idEstable,urlSegura,combinar,generarIndice} from './radar-core.mjs';
+const config = JSON.parse(await readFile(new URL('../radar.config.json',import.meta.url),'utf8'));
+const FECHA = fechaPeru();
+let REGION = config.regiones[0];
+const slug = s => normalizar(s).replace(/ /g,'-');
 
 const SALIDA = 'oportunidades.json';
-const HOY = new Date(); HOY.setHours(0, 0, 0, 0);
+const HOY = new Date(FECHA + 'T00:00:00-05:00');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
            '(KHTML, like Gecko) Chrome/125.0 Safari/537.36';
@@ -105,12 +112,12 @@ const norm = s => (s || '')
 
 const limpiar = s => (s || '').toString().replace(/\s+/g, ' ').trim();
 
-async function traer(url, intentos = 3) {
+async function traer(url, intentos = 2) {
   for (let i = 1; i <= intentos; i++) {
     try {
       const r = await fetch(url, {
         headers: { 'User-Agent': UA, 'Accept-Language': 'es-PE,es;q=0.9' },
-        signal: AbortSignal.timeout(30000)
+        signal: AbortSignal.timeout(12000)
       });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return await r.text();
@@ -158,14 +165,13 @@ function horaDe(txt) {
    Es guía de priorización, no garantía. Igual que siempre.
    ───────────────────────────────────────────────────────────── */
 function puntuar(o) {
-  const txt = norm(o.titulo + ' ' + (o.oficial.entidad || '') + ' ' +
-                   (o.analisis?.detalle || ''));
+  const txt = norm(o.titulo);
 
   /* Afinidad: el mejor grupo de vocabulario que aparece */
   let afinidad = 0;
   const rubros = [];
   for (const g of VOCABULARIO) {
-    if (g.terminos.some(t => txt.includes(t))) {
+    if (g.terminos.some(t => txt.includes(norm(t)))) {
       rubros.push(g.rubro);
       afinidad = Math.max(afinidad, g.peso);
     }
@@ -214,12 +220,8 @@ function puntuar(o) {
   if (menor) monto = 4;
 
   /* Requisitos acreditables: alto si es del rubro con historial */
-  let requisitos = 7;
-  if (rubros.includes('Pozo a tierra')) requisitos = 13;
-  else if (rubros.includes('Eléctrico') || rubros.includes('Electromecánico')) requisitos = 10;
-  else if (rubros.includes('Solar')) requisitos = 10;
-  if (menor) requisitos += 2;
-  requisitos = Math.min(15, requisitos);
+  let requisitos = 0; /* Solo se acredita leyendo bases y respaldos. */
+
 
   return {
     encaje: { afinidad, distancia, monto, subcontrato, competencia, plazo, requisitos },
@@ -234,13 +236,13 @@ function puntuar(o) {
    se contradice entre cargas. Solo la ficha trae la HORA.
    ───────────────────────────────────────────────────────────── */
 async function fuenteMenores() {
-  const nombre = 'Contrataciones menores ≤ 8 UIT';
+  const nombre = 'LicitacionesPerú — contratos menores';
   const encontradas = [];
   const ids = new Set();
 
   try {
     /* Listado ordenado por publicación, primeras páginas */
-    for (let p = 1; p <= 4; p++) {
+    for (let p = 1; p <= config.paginasPorFuente; p++) {
       const url = `https://licitacionesperu.pe/contrataciones-menores/` +
                   `?status=Vigente&year=${HOY.getFullYear()}&cotizable=1` +
                   `&sort=published_at+DESC&page=${p}`;
@@ -253,68 +255,17 @@ async function fuenteMenores() {
     log(`  · ${ids.size} fichas candidatas en el listado`);
 
     /* Se abre cada ficha y se filtra por Áncash */
-    let leidas = 0;
-    for (const id of ids) {
+    let leidas = 0, fichasFallidas = 0;
+    for (const id of [...ids].slice(0,config.maxFichasMenores)) {
       try {
         const html = await traer(`https://licitacionesperu.pe/contrataciones-menores/${id}/`, 2);
-        const $ = cheerio.load(html);
-        const texto = limpiar($('body').text());
-        leidas++;
-
-        if (!/ANCASH|ÁNCASH/i.test(texto)) { await pausa(250); continue; }
-
-        const titulo = limpiar($('h1').first().text()) ||
-                       limpiar($('title').text()).split('·')[0];
-
-        /* "Fin cotización" es el único campo que manda.
-           La hora SOLO se toma de la ventana de texto que sigue a esa
-           etiqueta. Nunca del resto de la página: ahí hay relojes de
-           publicación y de servidor que darían una hora falsa. */
-        let cierra = null, hora = null;
-        const iFin = texto.search(/Fin\s*(?:de\s*)?cotizaci[oó]n/i);
-        if (iFin >= 0) {
-          const ventana = texto.slice(iFin, iFin + 90);
-          cierra = aISO(ventana);
-          hora = horaDe(ventana.replace(/\d{1,2}[\/\-]\d{1,2}[\/\-]\d{4}/, ''));
-        }
-        if (!cierra) {
-          const f = texto.match(/(\d{1,2}\/\d{1,2}\/\d{4})/g) || [];
-          cierra = aISO(f[f.length - 1]);
-        }
-
-        const entidad = limpiar(
-          texto.match(/Gobierno Regional de [A-Za-zÁÉÍÓÚáéíóúñÑ\- ]{3,60}/)?.[0] ||
-          texto.match(/Municipalidad [A-Za-zÁÉÍÓÚáéíóúñÑ\- ]{3,60}/)?.[0] ||
-          texto.match(/Universidad [A-Za-zÁÉÍÓÚáéíóúñÑ\- ]{3,60}/)?.[0] || ''
-        );
-
-        /* ANCASH / PROVINCIA / DISTRITO */
-        const ubi = texto.match(/ANCASH\s*\/\s*([A-ZÁÉÍÓÚÑ ]{3,30})\s*\/\s*([A-ZÁÉÍÓÚÑ ]{3,30})/i);
-
-        const nomen = texto.match(/CM-\s*\d+\s*-\s*\d{4}\s*-[A-ZÁÉÍÓÚÑ0-9 \-\."]{3,60}/i)?.[0];
-
-        encontradas.push({
-          _id: 'cm' + id,
-          titulo: titulo || 'Contratación menor ' + id,
-          oficial: {
-            entidad: entidad || 'No verificada',
-            unidad: 'No verificada',
-            nomenclatura: limpiar(nomen) || 'No publicada',
-            contrato: id,
-            tipo: /bien/i.test(texto) && !/servicio/i.test(texto) ? 'Bien' : 'Servicio',
-            modalidad: 'Contratación menor ≤ 8 UIT · cotizable',
-            provincia: limpiar(ubi?.[1]) || 'No verificada',
-            distrito: limpiar(ubi?.[2]) || 'No verificado',
-            cierra, hora, cui: null, monto: null,
-            fuente: 'OECE — contrataciones menores',
-            fuente_url: `https://licitacionesperu.pe/contrataciones-menores/${id}/`,
-            verificado: HOY.toISOString().slice(0, 10)
-          }
-        });
+        const resultado=parseMenor(html,id,config.regiones,FECHA);
+        if(resultado.reconocida) leidas++;
+        if(resultado.oportunidad) encontradas.push(resultado.oportunidad);
         await pausa(250);
-      } catch { /* una ficha caída no tumba el barrido */ }
+      } catch { fichasFallidas++; }
     }
-    diagnostico.push({ fuente: nombre, estado: 'ok', fichas_leidas: leidas, de_ancash: encontradas.length });
+    diagnostico.push({ fuente: nombre, estado: leidas > 0 && fichasFallidas === 0 ? 'ok' : 'FALLÓ', fichas_fallidas:fichasFallidas, fichas_leidas: leidas, coincidencias_regiones: encontradas.length });
   } catch (e) {
     diagnostico.push({ fuente: nombre, estado: 'FALLÓ', error: String(e.message || e) });
   }
@@ -329,12 +280,12 @@ async function fuenteMenores() {
    así el parser no se rompe si el sitio reordena la tabla.
    ───────────────────────────────────────────────────────────── */
 async function fuenteRegistro() {
-  const nombre = 'PerúLicitaciones — Áncash';
+  const nombre = 'PerúLicitaciones — ' + REGION;
   const encontradas = [];
   try {
     let filas = 0;
-    for (let p = 1; p <= 4; p++) {
-      const html = await traer(`https://www.perulicitaciones.com/departamento/ancash/${p}.html`);
+    for (let p = 1; p <= config.paginasPorFuente; p++) {
+      const html = await traer(`https://www.perulicitaciones.com/departamento/${slug(REGION)}/${p}.html`);
       const $ = cheerio.load(html);
       const trs = $('table tr').toArray();
       if (trs.length <= 1) break;
@@ -365,26 +316,27 @@ async function fuenteRegistro() {
         if (!titulo) continue;
 
         encontradas.push({
-          _id: 'pl' + norm(titulo).slice(0, 40).replace(/[^a-z0-9]+/g, '-'),
-          titulo: titulo.slice(0, 160),
+          _id: 'pl' + idEstable(entidad + '|' + titulo),
+          titulo,
           oficial: {
             entidad: entidad || 'No verificada',
             unidad: 'No verificada',
             nomenclatura: 'No publicada',
             tipo: tipo || 'No verificado',
             modalidad: 'No verificada',
+            region:REGION, sector:'publico',
             provincia: provincia || 'No verificada',
             distrito: 'No verificado',
             cierra, hora: null, cui: null, monto: null,
             fuente: 'PerúLicitaciones',
-            fuente_url: `https://www.perulicitaciones.com/departamento/ancash/${p}.html`,
-            verificado: HOY.toISOString().slice(0, 10)
+            fuente_url: urlSegura(new URL($(tr).find('a[href]').last().attr('href') || '',`https://www.perulicitaciones.com/departamento/${slug(REGION)}/${p}.html`).href),
+            verificado: FECHA
           }
         });
       }
       await pausa(700);
     }
-    diagnostico.push({ fuente: nombre, estado: 'ok', filas_leidas: filas, vigentes: encontradas.length });
+    diagnostico.push({ fuente: nombre, estado: filas > 0 ? 'ok' : 'FALLÓ', filas_leidas: filas, vigentes: encontradas.length });
   } catch (e) {
     diagnostico.push({ fuente: nombre, estado: 'FALLÓ', error: String(e.message || e) });
   }
@@ -397,10 +349,10 @@ async function fuenteRegistro() {
    trajo procesos que PerúLicitaciones no tenía.
    ───────────────────────────────────────────────────────────── */
 async function fuentePerucontrata() {
-  const nombre = 'PerúContrata — Áncash';
+  const nombre = 'PerúContrata — ' + REGION;
   const encontradas = [];
   try {
-    const html = await traer('https://www.perucontrata.com.pe/licitaciones-peru/ancash/');
+    const html = await traer(`https://www.perucontrata.com.pe/licitaciones-peru/${slug(REGION)}/`);
     const $ = cheerio.load(html);
 
     $('article, .card, li, tr, div').each((_, el) => {
@@ -411,10 +363,10 @@ async function fuentePerucontrata() {
 
       const cierra = fechas.sort()[fechas.length - 1];
       if (diasRestantes(cierra) < 0) return;
-      if (!PISTAS_ANCASH.some(p => norm(t).includes(p))) return;
+      if (norm(REGION)==='ancash' && !PISTAS_ANCASH.some(p => norm(t).includes(norm(p)))) return;
 
       const titulo = t.replace(/\d{1,2}\/\d{1,2}\/\d{4}/g, '').slice(0, 160);
-      const id = 'pc' + norm(titulo).slice(0, 40).replace(/[^a-z0-9]+/g, '-');
+      const id = 'pc' + idEstable(titulo);
       if (encontradas.some(x => x._id === id)) return;
 
       encontradas.push({
@@ -425,15 +377,16 @@ async function fuentePerucontrata() {
           unidad: 'No verificada', nomenclatura: 'No publicada',
           tipo: (t.match(/\b(Obra|Bien|Servicio|Consultor[ií]a)\b/i)?.[0]) || 'No verificado',
           modalidad: (t.match(/(Licitaci[oó]n P[uú]blica[^\.,]{0,12}|Concurso P[uú]blico[^\.,]{0,12}|Adjudicaci[oó]n[^\.,]{0,20})/i)?.[0]) || 'No verificada',
+          region:REGION, sector:'publico',
           provincia: 'No verificada', distrito: 'No verificado',
           cierra, hora: null, cui: null, monto: null,
           fuente: 'PerúContrata',
-          fuente_url: 'https://www.perucontrata.com.pe/licitaciones-peru/ancash/',
-          verificado: HOY.toISOString().slice(0, 10)
+          fuente_url: `https://www.perucontrata.com.pe/licitaciones-peru/${slug(REGION)}/`,
+          verificado: FECHA
         }
       });
     });
-    diagnostico.push({ fuente: nombre, estado: 'ok', vigentes: encontradas.length });
+    diagnostico.push({ fuente: nombre, estado: encontradas.length > 0 ? 'ok' : 'FALLÓ', vigentes: encontradas.length });
   } catch (e) {
     diagnostico.push({ fuente: nombre, estado: 'FALLÓ', error: String(e.message || e) });
   }
@@ -443,90 +396,68 @@ async function fuentePerucontrata() {
 /* ─────────────────────────────────────────────────────────────
    7. ARMADO
    ───────────────────────────────────────────────────────────── */
-async function main() {
-  log('CHASKI — barrido del', HOY.toISOString().slice(0, 10));
 
-  const previo = JSON.parse(await readFile(SALIDA, 'utf8'));
-
-  log('▸ Contrataciones menores…');   const a = await fuenteMenores();
-  log('▸ Registro de Áncash…');       const b = await fuenteRegistro();
-  log('▸ PerúContrata…');             const c = await fuentePerucontrata();
-
-  const crudas = [...a, ...b, ...c];
-  const vistos = new Set();
-  const oportunidades = [];
-
-  for (const o of crudas) {
-    const clave = norm(o.titulo).slice(0, 55);
-    if (vistos.has(clave)) continue;
-    vistos.add(clave);
-
-    const d = diasRestantes(o.oficial.cierra);
-    if (d === null || d < 0) continue;
-
-    const { encaje, rubros } = puntuar(o);
-    const total = Object.values(encaje).reduce((x, y) => x + y, 0);
-
-    /* Umbral: por debajo de 45 es ruido, no oportunidad */
-    if (total < 45) continue;
-
-    const id = o._id; delete o._id;
-    oportunidades.push({
-      id,
-      titulo: o.titulo,
-      oficial: o.oficial,
-      analisis: {
-        resumen: `${rubros.join(' · ')} · cierra en ${d} día${d === 1 ? '' : 's'}.`,
-        detalle: 'Detectado automáticamente por el motor. Abre la ficha de origen ' +
-                 'para confirmar alcance, valor referencial y requisitos antes de cotizar.',
-        rubros,
-        via: /menor/i.test(o.oficial.modalidad) || /servicio/i.test(o.oficial.tipo)
-             ? 'directa' : 'subcontrato',
-        certeza: 'hipotesis'
-      },
-      porverificar: [
-        o.oficial.hora
-          ? `Confirmar en la ficha que la hora de cierre es ${o.oficial.hora}`
-          : 'ABRIR LA FICHA Y VER LA HORA DE CIERRE — el motor trae la fecha, no la hora',
-        'Valor referencial y plazo de ejecución',
-        'Requisitos de experiencia y si admiten consorcio'
-      ],
-      encaje
-    });
+export async function fuenteWeb(cfg = config.busquedaWeb, token = process.env.BRAVE_SEARCH_API_KEY, request = fetch) {
+  const id = 'web';
+  if (!cfg.habilitada || !token) return {oportunidades:[],diagnostico:{id,fuente:'Brave Search',estado:'omitida',motivo:!cfg.habilitada?'Desactivada en configuración':'Falta BRAVE_SEARCH_API_KEY'}};
+  const oportunidades = [], errores = [];
+  let completadas = 0;
+  for(const consulta of cfg.consultas.slice(0,cfg.maxConsultas)) {
+    try {
+      const u = new URL('https://api.search.brave.com/res/v1/web/search');
+      u.search = new URLSearchParams({q:consulta.q,search_lang:'es',count:'10',freshness:'pm'});
+      const r = await request(u,{headers:{'X-Subscription-Token':token,Accept:'application/json'},signal:AbortSignal.timeout(12000)});
+      if(!r.ok) throw new Error('HTTP '+r.status);
+      const data = await r.json();
+      if(!Array.isArray(data.web?.results)) throw new Error('Formato de respuesta no reconocido');
+      for(const item of data.web.results) {
+        const url = urlSegura(item.url);
+        if(!url || !item.title) continue;
+        oportunidades.push({id:'web-'+idEstable(url),titulo:item.title,fuente_id:id,es_pista:true,
+          verificacion:'pendiente',estado_dato:'detectado',
+          oficial:{entidad:new URL(url).hostname,tipo:'Por verificar',sector:consulta.sector,region:'Por verificar',
+            provincia:'Por verificar',distrito:'Por verificar',cierra:null,hora:null,monto:null,nomenclatura:'No publicada',
+            detectado:FECHA,fuente:'Brave Search — pista web',fuente_url:url},
+          analisis:{resumen:'Pista web: confirmar que existe una convocatoria vigente.',detalle:'Detectada mediante búsqueda web; no se han comprobado requisitos ni fecha límite.',rubros:[],via:'por verificar',certeza:'hipotesis'},
+          porverificar:['Confirmar convocatoria, comprador y fecha de cierre en el enlace original.','Revisar alcance, requisitos y costos.'],
+          encaje:{afinidad:0,distancia:0,monto:0,subcontrato:0,competencia:0,plazo:0,requisitos:0}});
+      }
+      completadas++;
+    } catch { errores.push('Una consulta no pudo completarse.'); }
+    if(request===fetch) await pausa(1100);
   }
-
-  oportunidades.sort((x, y) =>
-    (x.oficial.cierra || '9999').localeCompare(y.oficial.cierra || '9999') ||
-    Object.values(y.encaje).reduce((a, b) => a + b, 0) -
-    Object.values(x.encaje).reduce((a, b) => a + b, 0));
-
-  /* ── Salvaguarda: nunca publicar vacío ────────────────────── */
-  const fallaron = diagnostico.filter(d => d.estado === 'FALLÓ').length;
-  if (!oportunidades.length) {
-    log('‼ CERO resultados. Se conserva el archivo anterior intacto.');
-    diagnostico.push({ nota: 'Barrido sin resultados: se conservó el JSON previo.' });
-    previo.diagnostico = { fecha: HOY.toISOString().slice(0,10), fuentes: diagnostico, publicado: false };
-    await writeFile(SALIDA, JSON.stringify(previo, null, 2) + '\n');
-    return;
-  }
-
-  const salida = {
-    ...previo,
-    actualizado: HOY.toISOString().slice(0, 10),
-    hora: new Date().toLocaleTimeString('es-PE', { timeZone: 'America/Lima', hour: '2-digit', minute: '2-digit' }),
-    oportunidades,
-    diagnostico: {
-      fecha: HOY.toISOString().slice(0, 10),
-      fuentes: diagnostico,
-      publicado: true,
-      total: oportunidades.length,
-      fuentes_caidas: fallaron
-    }
-  };
-
-  await writeFile(SALIDA, JSON.stringify(salida, null, 2) + '\n');
-  log(`✔ ${oportunidades.length} oportunidades · ${fallaron} fuente(s) caída(s)`);
-  console.table(diagnostico);
+  return {oportunidades,diagnostico:{id,fuente:'Brave Search',estado:errores.length?'FALLÓ':'ok',consultas:completadas,errores:errores.length,resultados:oportunidades.length}};
 }
 
-main().catch(e => { console.error('Error fatal:', e); process.exit(1); });
+async function main() {
+  const previo = JSON.parse(await readFile(SALIDA,'utf8'));
+  const nuevas = [];
+  const ejecutar = async (id, fn) => {
+    const desde = diagnostico.length;
+    const resultados = await fn();
+    const ds = diagnostico.slice(desde);
+    ds.forEach(d => { d.id=id; });
+    for(const o of resultados) {
+      if(!fechaValida(o.oficial.cierra) || o.oficial.cierra < FECHA) continue;
+      const {encaje,rubros} = puntuar(o);
+      if(!encaje.afinidad || Object.values(encaje).reduce((a,b)=>a+b,0)<config.umbral) continue;
+      nuevas.push({id:o._id, titulo:o.titulo, oficial:o.oficial, fuente_id:id, verificacion:'pendiente',estado_dato:'detectado',encaje,
+        analisis:{resumen:rubros.join(' · '),detalle:'Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.',rubros,via:'por verificar',certeza:'hipotesis'},
+        porverificar:['Confirmar fecha y hora de cierre en la fuente del comprador.','Comprobar experiencia, documentos, costos y plazo de ejecución.']});
+    }
+  };
+  if(config.fuentes.menores) await ejecutar('menores',fuenteMenores);
+  for(const region of config.regiones) {
+    REGION=region;
+    if(config.fuentes.registro) await ejecutar('registro:'+slug(region),fuenteRegistro);
+    if(config.fuentes.perucontrata) await ejecutar('perucontrata:'+slug(region),fuentePerucontrata);
+  }
+  const web = await fuenteWeb(); nuevas.push(...web.oportunidades); diagnostico.push(web.diagnostico);
+  const salida = combinar(previo,nuevas,diagnostico,FECHA);
+  salida.hora = new Date().toLocaleTimeString('es-PE',{timeZone:'America/Lima',hour:'2-digit',minute:'2-digit'});
+  await writeFile(SALIDA,JSON.stringify(salida,null,2)+'\n');
+  await writeFile('indice.json',JSON.stringify(generarIndice(salida),null,2)+'\n');
+  console.table(diagnostico);
+  if(!diagnostico.some(d=>d.estado==='ok')) {console.error('Ninguna fuente pudo comprobarse; se conservaron los registros no vencidos.');process.exitCode=1;}
+}
+if(process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch(e => {console.error('Error fatal:',e.message);process.exitCode=1;});

@@ -1,5 +1,7 @@
 # El motor de CHASKI
 
+> Documento histórico de septiembre de 2026. La configuración y límites actuales se describen en [RADAR.md](RADAR.md). Los resultados históricos siguientes no prueban cobertura ni funcionamiento actuales.
+
 Lo que hace que la app deje de depender de que alguien le mande archivos.
 
 ---

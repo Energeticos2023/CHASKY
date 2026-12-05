@@ -9,12 +9,14 @@
       Si no la cambias, los celulares seguirán mostrando la versión vieja.
    ───────────────────────────────────────────────────────────── */
 
-const CACHE = 'chaski-2026-09-02';
+const CACHE = 'chaski-2026-12-05-radar';
 
 /* Esqueleto de la app: lo que hace falta para que abra sin señal. */
 const SHELL = [
   './',
   './index.html',
+  './search-core.js',
+  './radar-ui.js',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',

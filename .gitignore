@@ -1,0 +1,7 @@
+node_modules/
+source.zip
+_site/
+scripts/aplicar-mejoras.cjs
+scripts/actualizar-ui.cjs
+scripts/corregir-parser.cjs
+menor-muestra.html

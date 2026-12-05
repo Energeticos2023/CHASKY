@@ -1,5 +1,7 @@
 # ⚡ CHASKI
 
+La mejora del radar, su configuración y los pasos de activación se describen en [RADAR.md](RADAR.md).
+
 **El que trae la noticia primero.**
 
 Radar de oportunidades de negocio en electricidad, energía solar, pozos a tierra y mantenimiento para el Callejón de Huaylas, Áncash.
