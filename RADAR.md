@@ -12,7 +12,7 @@ npm test
 npm run radar
 ```
 
-`.github/workflows/radar.yml` programa el barrido a las 06:17 de Perú (11:17 UTC); GitHub puede retrasar las ejecuciones. También permite ejecución manual. Al incorporarlo a `main`, ejecuta el barrido y despliega el sitio mediante GitHub Pages. El repositorio debe permitir Actions, escritura de contenido y despliegue de Pages. La incorporación mediante PR se verifica antes de activar el horario.
+`.github/workflows/radar.yml` programa el barrido a las 09:00 de Perú (14:00 UTC); GitHub puede retrasar las ejecuciones. También permite ejecución manual. Las búsquedas automáticas se ejecutan por horario; los cambios de código no inician un barrido fuera de esa hora. Cada barrido despliega el sitio mediante GitHub Pages. El repositorio debe permitir Actions, escritura de contenido y despliegue de Pages. La incorporación mediante PR se verifica antes de activar el horario.
 
 El workflow publica el diagnóstico incluso si todas las fuentes fallan y termina con error para que el fallo quede visible. No se han configurado mensajes de correo ni WhatsApp.
 
