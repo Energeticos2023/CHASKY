@@ -455,6 +455,7 @@ mark{background:rgba(245,166,35,.3);color:var(--acc2);border-radius:3px;padding:
 
 <div id="toast"></div>
 
+<script src="search-core.js"></script>
 <script>
 var DATOS_EMBEBIDOS = {
   "actualizado": "2026-08-18",
@@ -1037,7 +1038,7 @@ function pintarMotor(){
   if(!res.length){
     el.innerHTML=cab+'<div class="vacio"><span class="em">🔍</span>'+
       'Nada en el índice local con esos criterios.<br>'+
-      'El índice tiene <b>'+INDICE.total+'</b> procesos verificados; crece con cada barrido.<br><br>'+
+      'El índice disponible tiene <b>'+INDICE.total+'</b> registros; revisa su fecha de actualización.<br><br>'+
       'Usa <b>Buscar en la web</b> más abajo para ir a las fuentes completas.</div>';
     return;
   }
@@ -1061,12 +1062,8 @@ function pintarMotor(){
 
 /* ── carga del índice ── */
 function cargarIndice(){
-  if(typeof INDICE_EMBEBIDO!=='undefined') INDICE=INDICE_EMBEBIDO;
-  fetch('indice.json?v='+Date.now())
-    .then(function(r){if(!r.ok)throw 0;return r.json();})
-    .then(function(d){ if(d&&d.registros&&d.registros.length>=INDICE.registros.length){
-      INDICE=d; if(document.getElementById('mResult')) pintarMotor(); } })
-    .catch(function(){});
+  INDICE=ChaskiSearch.indice(DATA);
+  if(document.getElementById('mResult')) pintarMotor();
 }
 
 
@@ -1452,7 +1449,7 @@ var ESTADOS=['Pendiente','Contactada','Evaluando','Descartada','Ganada'];
 
 function hoy0(){var d=new Date();d.setHours(0,0,0,0);return d;}
 function parseF(s){var p=String(s).split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
-function dias(s){return Math.round((parseF(s)-hoy0())/86400000);}
+function dias(s){var d=ChaskiSearch.dias(s);return d===null?NaN:d;}
 function fFull(s){var d=parseF(s);return DIA[d.getDay()]+' '+d.getDate()+' de '+MES[d.getMonth()];}
 function fCorta(s){var d=parseF(s);return d.getDate()+' '+MES[d.getMonth()].slice(0,3)+'.';}
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){
@@ -1484,7 +1481,7 @@ function pintarResumen(){
   var urg=vivas.filter(function(o){return dias(o.oficial.cierra)<=2;});
   var alto=vivas.filter(function(o){return score(o)>=75;});
   var favs=vivas.filter(function(o){return seg(o.id).fav;});
-  var hoyStr=new Date().toISOString().slice(0,10);
+  var hoyStr=ChaskiSearch.hoy();
   var segHoy=vivas.filter(function(o){var s=seg(o.id);return s.fecha&&s.fecha<=hoyStr;});
   var pend=vivas.filter(function(o){return seg(o.id).estado==='Pendiente';});
   var prox=vivas.length?vivas[0]:null;
@@ -1555,12 +1552,12 @@ function tarjeta(o){
 
     /* ── DATO OFICIAL ── */
     '<div class="blq of">'+
-      '<div class="bt">✓ Dato oficial</div>'+
+      '<div class="bt">'+(o.verificacion==='oficial'?'Dato confirmado en fuente oficial':'Datos de la fuente · por confirmar')+'</div>'+ 
       linea('Entidad',of.entidad)+
       (of.unidad&&of.unidad!=='No verificada'?linea('Unidad ejecutora',of.unidad):'')+
       linea('Nomenclatura',of.nomenclatura,of.nomenclatura.indexOf('No publicada')<0?o.id:null)+
       linea('Tipo',of.tipo+' · '+of.modalidad)+
-      linea('Lugar',(of.distrito&&of.distrito.indexOf('No ')<0?of.distrito+', ':'')+of.provincia+', Áncash')+
+      linea('Lugar',(of.distrito&&of.distrito.indexOf('No ')<0?of.distrito+', ':'')+of.provincia+', '+(of.region||'Áncash'))+
       (of.cui?linea('CUI',of.cui):'')+
       linea('Monto',of.monto?('S/ '+of.monto):'No verificado')+
       linea('Cierra',fFull(of.cierra)+(of.hora?' · '+of.hora:' · hora no verificada'))+
@@ -1766,7 +1763,7 @@ function aplicar(d,origen){
   var f=parseF(d.actualizado);
   document.getElementById('sb').innerHTML=
     'Actualizado el '+f.getDate()+' de '+MES[f.getMonth()]+(d.hora?', '+d.hora:'')+
-    ' · <span class="ver2">verificado uno por uno</span>';
+    ' · detecciones por confirmar';
   montarFiltros();
   pintarResumen(); pintar(); pintarPerms(); pintarDes(); pintarFuentes();
   if(typeof pintarBuscador==='function') pintarBuscador();
@@ -1839,5 +1836,6 @@ if('serviceWorker' in navigator){
 cargarIndice();
 
 </script>
+<script src="radar-ui.js"></script>
 </body>
 </html>

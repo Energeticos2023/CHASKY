@@ -1,0 +1,17 @@
+{
+  "regiones": ["Áncash", "Arequipa", "Lima"],
+  "paginasPorFuente": 2,
+  "maxFichasMenores": 40,
+  "umbral": 45,
+  "fuentes": {"menores": true, "registro": true, "perucontrata": true},
+  "busquedaWeb": {
+    "habilitada": false,
+    "maxConsultas": 4,
+    "consultas": [
+      {"sector":"publico", "q":"Perú (convocatoria OR cotización) (mantenimiento eléctrico OR subestación OR puesta a tierra)"},
+      {"sector":"publico", "q":"Perú (licitación OR requerimiento) (fotovoltaico OR luminaria solar OR terma solar)"},
+      {"sector":"privado", "q":"Perú (minera OR constructora) (convocatoria proveedores OR solicitud cotización) electricidad"},
+      {"sector":"privado", "q":"Perú (proveedores OR licitación privada) (mantenimiento electromecánico OR energía solar)"}
+    ]
+  }
+}
