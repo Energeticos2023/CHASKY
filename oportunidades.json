@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-05",
-  "hora": "12:35 a. m.",
+  "hora": "12:49 a. m.",
   "zona": "Callejón de Huaylas y Áncash",
   "metodo_encaje": {
     "descripcion": "Cada oportunidad se puntúa sobre 100 sumando siete factores. La puntuación es una guía de priorización, no una garantía.",
@@ -94,7 +94,57 @@
       "url": "https://www.ciadeco.com/pagina/producto.html"
     }
   ],
-  "oportunidades": [],
+  "oportunidades": [
+    {
+      "id": "cm118383",
+      "titulo": "Servicios de Mantenimientos Correctivos, para el Camion Volquete Mercedes Benz, Actros 3344, de Placa Egw-737, Registro Cv-071, a Cargo de la Unidad Zonal Vi Ancash, en el Marco del Plan Fem 2026",
+      "oficial": {
+        "entidad": "Mtc-proyecto Especial de Infraestructura de Transporte Nacional (provias Nacional)",
+        "unidad": "No verificada",
+        "nomenclatura": "CM-940-2026-UZANC",
+        "contrato": "118383",
+        "tipo": "Servicio",
+        "modalidad": "Contratación menor · por confirmar",
+        "region": "Áncash",
+        "provincia": "HUARAZ",
+        "distrito": "HUARAZ",
+        "cierra": "2026-12-07",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "sector": "publico",
+        "publicado": "2026-12-04",
+        "fuente": "LicitacionesPerú — contratos menores (agregador)",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/118383/",
+        "verificado": "2026-12-05"
+      },
+      "fuente_id": "menores",
+      "verificacion": "pendiente",
+      "estado_dato": "detectado",
+      "encaje": {
+        "afinidad": 7,
+        "distancia": 15,
+        "monto": 4,
+        "subcontrato": 15,
+        "competencia": 7,
+        "plazo": 8,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Infraestructura",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Infraestructura"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    }
+  ],
   "permanentes": [
     {
       "titulo": "Quedar en el padrón de proveedores de la DIRESA Áncash",
@@ -218,8 +268,8 @@
       {
         "fuente": "LicitacionesPerú — contratos menores",
         "estado": "FALLÓ",
-        "fichas_fallidas": 9,
-        "fichas_leidas": 31,
+        "fichas_fallidas": 13,
+        "fichas_leidas": 27,
         "coincidencias_regiones": 11,
         "id": "menores"
       },
@@ -267,7 +317,7 @@
       }
     ],
     "publicado": true,
-    "total": 0,
+    "total": 1,
     "fuentes_caidas": 4,
     "conservadas": 0,
     "limitaciones": [

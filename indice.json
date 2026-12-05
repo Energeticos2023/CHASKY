@@ -1,6 +1,24 @@
 {
   "generado": "2026-12-05",
-  "total": 0,
+  "total": 1,
   "nota": "Generado desde oportunidades.json; detección no equivale a cumplimiento.",
-  "registros": []
+  "registros": [
+    {
+      "id": "cm118383",
+      "titulo": "Servicios de Mantenimientos Correctivos, para el Camion Volquete Mercedes Benz, Actros 3344, de Placa Egw-737, Registro Cv-071, a Cargo de la Unidad Zonal Vi Ancash, en el Marco del Plan Fem 2026",
+      "objeto": "Infraestructura Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+      "entidad": "Mtc-proyecto Especial de Infraestructura de Transporte Nacional (provias Nacional)",
+      "tipo": "Servicio",
+      "region": "Áncash",
+      "provincia": "HUARAZ",
+      "distrito": "HUARAZ",
+      "cierra": "2026-12-07",
+      "hora": null,
+      "fuente": "LicitacionesPerú — contratos menores (agregador)",
+      "url": "https://licitacionesperu.pe/contrataciones-menores/118383/",
+      "sector": "publico",
+      "verificacion": "pendiente",
+      "convocada": "2026-12-04"
+    }
+  ]
 }
