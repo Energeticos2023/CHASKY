@@ -1,11 +1,8 @@
 name: Radar CHASKI
 on:
   schedule:
-    - cron: '17 11 * * *'
+    - cron: '0 14 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/**', 'radar.config.json', 'package*.json', '.github/workflows/radar.yml']
 permissions:
   contents: write
   pages: write
