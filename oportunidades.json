@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-05",
-  "hora": "12:49 a. m.",
+  "hora": "12:54 a. m.",
   "zona": "Callejón de Huaylas y Áncash",
   "metodo_encaje": {
     "descripcion": "Cada oportunidad se puntúa sobre 100 sumando siete factores. La puntuación es una guía de priorización, no una garantía.",
@@ -120,7 +120,7 @@
       },
       "fuente_id": "menores",
       "verificacion": "pendiente",
-      "estado_dato": "detectado",
+      "estado_dato": "conservado_sin_revalidar",
       "encaje": {
         "afinidad": 7,
         "distancia": 15,
@@ -268,9 +268,9 @@
       {
         "fuente": "LicitacionesPerú — contratos menores",
         "estado": "FALLÓ",
-        "fichas_fallidas": 13,
-        "fichas_leidas": 27,
-        "coincidencias_regiones": 11,
+        "fichas_fallidas": 17,
+        "fichas_leidas": 23,
+        "coincidencias_regiones": 9,
         "id": "menores"
       },
       {
@@ -319,7 +319,7 @@
     "publicado": true,
     "total": 1,
     "fuentes_caidas": 4,
-    "conservadas": 0,
+    "conservadas": 1,
     "limitaciones": [
       "Una detección requiere confirmar vigencia y requisitos en el comprador.",
       "Las pistas web no tienen cierre confirmado y se conservan hasta 14 días."
