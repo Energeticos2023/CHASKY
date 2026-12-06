@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-05",
-  "total": 59,
+  "generado": "2026-12-06",
+  "total": 57,
   "nota": "Generado desde oportunidades.json; detección no equivale a cumplimiento.",
   "registros": [
     {
@@ -72,23 +72,6 @@
       "convocada": null
     },
     {
-      "id": "plfab76db007d37b78e168",
-      "titulo": "PISO DEPORTIVO MULTICAPA DE POLIURETANO DE 11 mm - ADQUISICIÓN E INSTALACIÓN DE PISO POLIURETANO DE 11 MM A TODO COSTO, PARA LA OBRA: CONSTRUCCION DE LOSA DEPORTIVA Y COBERTURA DE INSTALACIONES DEPORTIVAS; EN EL(LA) I.E. GRAN LIBERTADOR SIMON BOLIVAR EN LA LOCALIDAD CAYLLOMA, DISTRITO DE CAYLLOMA, PROVINCIA CAYLLOMA, DEPARTAMENTO AREQUIPA",
-      "objeto": "Infraestructura Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-      "entidad": "MUNICIPALIDAD DISTRITAL DE CAYLLOMA",
-      "tipo": "Bien",
-      "region": "Arequipa",
-      "provincia": "No verificada",
-      "distrito": "No verificado",
-      "cierra": "2026-12-07",
-      "hora": null,
-      "fuente": "PerúLicitaciones",
-      "url": "https://www.perulicitaciones.com/departamento/arequipa/piso-deportivo-multicapa-de-poliuretano-de-11-mm-adquisici%EF%BF%BDn-e-instalaci%EF%BF%BDn-de-piso-poliuretano-de-11-mm-a-todo-costo-para-la-obra-construccion-de-losa-deportiva-y-cobertu-lct653668.html",
-      "sector": "publico",
-      "verificacion": "pendiente",
-      "convocada": null
-    },
-    {
       "id": "pl485388d78428845087e0",
       "titulo": "CONTRATACIÓN DE CONSULTORÍA DE OBRA SUPERVISION DE OBRA: \"CONSTRUCCION DE COBERTURA DE INSTALACIONES DEPORTIVAS, LOSA DEPORTIVA, SERVICIOS HIGIENICOS Y/O VESTIDORES Y CERCO PERIMETRICO; ADEMÁS DE OTROS ACTIVOS EN EL(LA) PARQUE PEDRO CARPIO VALENCIA E - CONTRATACIÓN DE CONSULTORÍA DE OBRA SUPERVISION DE OBRA: \"CONSTRUCCION DE COBERTURA DE INSTALACIONES DEPORTIVAS, LOSA DEPORTIVA, SERVICIOS HIGIENICOS Y/O VESTIDORES Y CERCO PERIMETRICO; ADEMÁS DE OTROS ACTIVOS EN EL(LA) PARQUE PEDRO CARPIO VALENCIA EN LA ASOCIACION URBANIZADORA PERUARBO 16 SECTOR PE",
       "objeto": "Consultoría Infraestructura Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
@@ -101,23 +84,6 @@
       "hora": null,
       "fuente": "PerúLicitaciones",
       "url": "https://www.perulicitaciones.com/departamento/arequipa/contrataci%EF%BF%BDn-de-consultor%EF%BF%BDa-de-obra-supervision-de-obra-construccion-de-cobertura-de-instalaciones-deportivas-losa-deportiva-servicios-higienicos-y-o-vestidores-y-cerco-p-lct653678.html",
-      "sector": "publico",
-      "verificacion": "pendiente",
-      "convocada": null
-    },
-    {
-      "id": "pldcc670a38abc9625481f",
-      "titulo": "CONTRATACION DEL SERVICIO DE EJECUCION DEL MANTENIMIENTO DEL MINICOMPLEJO DEPORTIVO UBICADO ENTRE LAS CALLES N° 06 Y N° 04 DE LA ASOCIACION HABITACIONAL CHACHANI I, DEL DISTRITO DE CERRO COLORADO, PROVINCIA AREQUIPA, REGION AREQUIPA - CONTRATACION DEL SERVICIO DE EJECUCION DEL MANTENIMIENTO DEL MINICOMPLEJO DEPORTIVO UBICADO ENTRE LAS CALLES N° 06 Y N° 04 DE LA ASOCIACION HABITACIONAL CHACHANI I, DEL DISTRITO DE CERRO COLORADO, PROVINCIA AREQUIPA, REGION AREQUIPA.",
-      "objeto": "Infraestructura Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-      "entidad": "MUNICIPALIDAD DISTRITAL DE CERRO COLORADO",
-      "tipo": "Servicio",
-      "region": "Arequipa",
-      "provincia": "No verificada",
-      "distrito": "No verificado",
-      "cierra": "2026-12-07",
-      "hora": null,
-      "fuente": "PerúLicitaciones",
-      "url": "https://www.perulicitaciones.com/departamento/arequipa/contratacion-del-servicio-de-ejecucion-del-mantenimiento-del-minicomplejo-deportivo-ubicado-entre-las-calles-n%EF%BF%BD-06-y-n%EF%BF%BD-04-de-la-asociacion-habitacional-chachani-i-del-di-lct653681.html",
       "sector": "publico",
       "verificacion": "pendiente",
       "convocada": null
@@ -140,21 +106,21 @@
       "convocada": null
     },
     {
-      "id": "pl9545c2222747d5dea67b",
-      "titulo": "ADQUISICION E INSTALACIÓN DE JUEGOS INFANTILES MODULARES, para la obra denominada: ¿RENOVACION DE LOSA DEPORTIVA, AMBIENTE DE JUEGOS RECREATIVOS Y AMBIENTE COMPLEMENTARIO; EN EL(LA) PARQUE INFANTIL DIVINO NIÑO JESÚS, DISTRITO DE PUNTA DE BOMBON, PROV - ADQUISICION E INSTALACIÓN DE JUEGOS INFANTILES MODULARES, para la obra denominada: ¿RENOVACION DE LOSA DEPORTIVA, AMBIENTE DE JUEGOS RECREATIVOS Y AMBIENTE COMPLEMENTARIO; EN EL(LA) PARQUE INFANTIL DIVINO NIÑO JESÚS, DISTRITO DE PUNTA DE BOMBON, PROVINCIA ISLAY, DEPARTAMENTO AREQUIPA CUI 2738035¿.",
+      "id": "cm118510",
+      "titulo": "Adquisición de Insumos Médicos de Alta Rotación para las Areas Usuarias del Hospital Central Majes",
       "objeto": "Infraestructura Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-      "entidad": "MUNICIPALIDAD DISTRITAL DE PUNTA DE BOMBON",
+      "entidad": "Gobierno Regional de Arequipa - Hospital Central de Majes ING. Angel Gabriel Chura Gallegos",
       "tipo": "Bien",
       "region": "Arequipa",
-      "provincia": "No verificada",
-      "distrito": "No verificado",
-      "cierra": "2026-12-07",
+      "provincia": "CAYLLOMA",
+      "distrito": "MAJES",
+      "cierra": "2026-12-08",
       "hora": null,
-      "fuente": "PerúLicitaciones",
-      "url": "https://www.perulicitaciones.com/departamento/arequipa/adquisicion-e-instalaci%EF%BF%BDn-de-juegos-infantiles-modulares-para-la-obra-denominada-%EF%BF%BDrenovacion-de-losa-deportiva-ambiente-de-juegos-recreativos-y-ambiente-complementario-en-lct653696.html",
+      "fuente": "LicitacionesPerú — contratos menores (agregador)",
+      "url": "https://licitacionesperu.pe/contrataciones-menores/118510/",
       "sector": "publico",
       "verificacion": "pendiente",
-      "convocada": null
+      "convocada": "2026-12-06"
     },
     {
       "id": "pl909b0921a35696b85a3b",
