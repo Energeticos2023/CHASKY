@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-13",
-  "hora": "12:32 a. m.",
+  "hora": "11:52 p. m.",
   "zona": "Callejón de Huaylas y Áncash",
   "metodo_encaje": {
     "descripcion": "Cada oportunidad se puntúa sobre 100 sumando siete factores. La puntuación es una guía de priorización, no una garantía.",
@@ -2144,7 +2144,7 @@
       {
         "fuente": "PerúContrata — Arequipa",
         "estado": "ok",
-        "vigentes": 1,
+        "vigentes": 3,
         "id": "perucontrata:arequipa"
       },
       {
@@ -2157,7 +2157,7 @@
       {
         "fuente": "PerúContrata — Lima",
         "estado": "ok",
-        "vigentes": 6,
+        "vigentes": 2,
         "id": "perucontrata:lima"
       },
       {
