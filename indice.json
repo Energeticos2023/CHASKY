@@ -1,25 +1,8 @@
 {
-  "generado": "2026-12-26",
-  "total": 55,
+  "generado": "2026-12-27",
+  "total": 53,
   "nota": "Generado desde oportunidades.json; detección no equivale a cumplimiento.",
   "registros": [
-    {
-      "id": "cm121766",
-      "titulo": "Denominación de la Contratación Adquisición de Repelentes Frente a Riesgos Ocupacionales de los Servidores de las Sedes de las Estaciones de Control del Espectro Radioeléctrico (ecer), las Sedes de los Centros Desconcentrados Territoriales (cdt) y las Sedes y Locales Institucionales Ubicados en Lima del Ministerio de Transportes y Comunicaciones, en el Marco de las Acciones Preventivas del Fenómeno del Niño 2026-2027.",
-      "objeto": "Eléctrico Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-      "entidad": "Ministerio de Transportes y Comunicaciones",
-      "tipo": "Bien",
-      "region": "Lima",
-      "provincia": "LIMA",
-      "distrito": "LIMA",
-      "cierra": "2026-12-26",
-      "hora": null,
-      "fuente": "LicitacionesPerú — contratos menores (agregador)",
-      "url": "https://licitacionesperu.pe/contrataciones-menores/121766/",
-      "sector": "publico",
-      "verificacion": "pendiente",
-      "convocada": "2026-12-24"
-    },
     {
       "id": "cm121748",
       "titulo": "Contratacion del Servicio de Un Medico Especialista en Pediatria para el Hospital San Juan de Dios Caraz",
@@ -288,23 +271,6 @@
       "hora": null,
       "fuente": "PerúLicitaciones",
       "url": "https://www.perulicitaciones.com/departamento/ancash/contratacion-para-la-ejecuci%EF%BF%BDn-del-servicio-mantenimiento-de-cobertura-metalica-y-sistema-electrico-del-terminal-terreste-el-chimbador-del-distrito-de-chimbote-provincia--lct653600.html",
-      "sector": "publico",
-      "verificacion": "pendiente",
-      "convocada": null
-    },
-    {
-      "id": "pl52b87a80227bc24a73f3",
-      "titulo": "CONTRATACIÓN DE LA SUPERVISIÓN DE LA OBRA \"CONSTRUCCION DE COBERTURA DE INSTALACIONES DEPORTIVAS; REMODELACION DE AMBIENTE DE RECREACION ACTIV; RENOVACION DE LOSA DEPORTIVA Y MOBILIARIO DEPORTIVO - RECREATIVO; EN EL (LA) PARQUE A LADO DE LA MZ. M - CONTRATACIÓN DE LA SUPERVISIÓN DE LA OBRA \"CONSTRUCCION DE COBERTURA DE INSTALACIONES DEPORTIVAS; REMODELACION DE AMBIENTE DE RECREACION ACTIVA; RENOVACION DE LOSA DEPORTIVA Y MOBILIARIO DEPORTIVO - RECREATIVO; EN EL(LA) PARQUE A LADO DE LA MZ M SECTOR V DE LA ASOCIACION JOSE LUIS BUSTAMANTE",
-      "objeto": "Infraestructura Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-      "entidad": "MUNICIPALIDAD DISTRITAL DE CERRO COLORADO",
-      "tipo": "Consultoría de Obra",
-      "region": "Arequipa",
-      "provincia": "No verificada",
-      "distrito": "No verificado",
-      "cierra": "2026-12-28",
-      "hora": null,
-      "fuente": "PerúLicitaciones",
-      "url": "https://www.perulicitaciones.com/departamento/arequipa/contrataci%EF%BF%BDn-de-la-supervisi%EF%BF%BDn-de-la-obra-construccion-de-cobertura-de-instalaciones-deportivas-remodelacion-de-ambiente-de-recreacion-activ-renovacion-de-losa-deportiva--lct653986.html",
       "sector": "publico",
       "verificacion": "pendiente",
       "convocada": null
