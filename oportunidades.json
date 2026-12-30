@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29",
-  "hora": "04:05 p. m.",
+  "actualizado": "2026-12-30",
+  "hora": "03:35 p. m.",
   "zona": "Callejón de Huaylas y Áncash",
   "metodo_encaje": {
     "descripcion": "Cada oportunidad se puntúa sobre 100 sumando siete factores. La puntuación es una guía de priorización, no una garantía.",
@@ -96,27 +96,76 @@
   ],
   "oportunidades": [
     {
-      "id": "cm121871",
-      "titulo": "Servicio de Retiro de Cableado Eléctrico en Desuso, Acondicionamiento de Instalación Eléctrica Existente y Rehabilitación y Reforzamiento Estructural de las Tapas del Piso Ubicado en la Zona Media del Hangar 1007",
+      "id": "cm121852",
+      "titulo": "Servicio de Desinstalación e Instalación de Equipos de Aire Acondicionado de la Sede Arequipa y Enap de la Autoridad Nacional del Servicio Civil",
       "oficial": {
-        "entidad": "Servicio de Mantenimiento del Perú Sociedad Anónima Cerrada",
+        "entidad": "Autoridad Nacional del Servicio Civil",
         "unidad": "No verificada",
-        "nomenclatura": "CM-28-2026-SEMSAC",
-        "contrato": "121871",
+        "nomenclatura": "CM-712-2026-SERVIR",
+        "contrato": "121852",
         "tipo": "Servicio",
         "modalidad": "Contratación menor · por confirmar",
         "region": "Lima",
         "provincia": "LIMA",
-        "distrito": "SANTIAGO DE SURCO",
-        "cierra": "2026-12-29",
+        "distrito": "LIMA",
+        "cierra": "2026-12-30",
         "hora": null,
         "cui": null,
         "monto": null,
         "sector": "publico",
-        "publicado": "2026-12-29",
+        "publicado": "2026-12-28",
         "fuente": "LicitacionesPerú — contratos menores (agregador)",
-        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/121871/",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/121852/",
         "verificado": "2026-12-29"
+      },
+      "fuente_id": "menores",
+      "verificacion": "pendiente",
+      "estado_dato": "conservado_sin_revalidar",
+      "encaje": {
+        "afinidad": 16,
+        "distancia": 4,
+        "monto": 4,
+        "subcontrato": 15,
+        "competencia": 9,
+        "plazo": 5,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Electromecánico",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Electromecánico"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    },
+    {
+      "id": "cm122051",
+      "titulo": "Contratar el Servicio de Arrendamiento de Un Inmueble Destinado Al Funcionamiento de la Oficina de Atención Al Cliente de el Pedregal, a Fin de Garantizar la Continuidad Operativa y el Adecuado Desarrollo de las Actividades Comerciales de Sociedad Eléctrica del Sur Oeste S.A.",
+      "oficial": {
+        "entidad": "Sociedad Electrica del Sur Oeste S.A.",
+        "unidad": "No verificada",
+        "nomenclatura": "CM-711-2026-GC/DAC",
+        "contrato": "122051",
+        "tipo": "Servicio",
+        "modalidad": "Contratación menor · por confirmar",
+        "region": "Arequipa",
+        "provincia": "AREQUIPA",
+        "distrito": "AREQUIPA",
+        "cierra": "2026-12-30",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "sector": "publico",
+        "publicado": "2026-12-30",
+        "fuente": "LicitacionesPerú — contratos menores (agregador)",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/122051/",
+        "verificado": "2026-12-30"
       },
       "fuente_id": "menores",
       "verificacion": "pendiente",
@@ -145,244 +194,6 @@
       ]
     },
     {
-      "id": "pla52caca21a65e8666131",
-      "titulo": "CONTRATACIÓN DE CONSULTORÍA DE OBRA PARA LA ELABORACIÓN DE EXPEDIENTE TÉCNICO DEL PROYECTO: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y CREACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EN LA LOCALI - CONTRATACIÓN DE CONSULTORÍA DE OBRA PARA LA ELABORACIÓN DE EXPEDIENTE TÉCNICO DEL PROYECTO: MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y CREACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EN LA LOCALIDAD DE VISTA ALEGRE, CRUZ PAMPA Y LUCAS PAMPA DIST",
-      "oficial": {
-        "entidad": "GOBIERNO LOCAL DISTRITAL DE MARCARA",
-        "unidad": "No verificada",
-        "nomenclatura": "No publicada",
-        "tipo": "Consultoría de Obra",
-        "modalidad": "No verificada",
-        "region": "Áncash",
-        "sector": "publico",
-        "provincia": "No verificada",
-        "distrito": "No verificado",
-        "cierra": "2026-12-29",
-        "hora": null,
-        "cui": null,
-        "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contrataci%EF%BF%BDn-de-consultor%EF%BF%BDa-de-obra-para-la-elaboraci%EF%BF%BDn-de-expediente-t%EF%BF%BDcnico-del-proyecto-mejoramiento-del-servicio-de-agua-potable-rural-y-creacion-del-servicio-de-alca-lct654026.html",
-        "verificado": "2026-12-29"
-      },
-      "fuente_id": "registro:ancash",
-      "verificacion": "pendiente",
-      "estado_dato": "detectado",
-      "encaje": {
-        "afinidad": 13,
-        "distancia": 4,
-        "monto": 8,
-        "subcontrato": 11,
-        "competencia": 8,
-        "plazo": 3,
-        "requisitos": 0
-      },
-      "analisis": {
-        "resumen": "Consultoría · Infraestructura",
-        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-        "rubros": [
-          "Consultoría",
-          "Infraestructura"
-        ],
-        "via": "por verificar",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Confirmar fecha y hora de cierre en la fuente del comprador.",
-        "Comprobar experiencia, documentos, costos y plazo de ejecución."
-      ]
-    },
-    {
-      "id": "plf6cb0c6ae511e7bc656e",
-      "titulo": "CONTRATACIÓN DE CONSULTORÍA DE OBRA PARA LA SUPERVISIÓN DE LA OBRA: ¿CREACIÓN DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZA PRINCIPAL DEL SECTOR CHACAPATAC DEL CENTRO POBLADO DE COCHAO, DISTRITO DE CHAVÍN DE HUÁNTAR DE LA PROVINCIA DE HUARI - CONTRATACIÓN DE CONSULTORÍA DE OBRA PARA LA SUPERVISIÓN DE LA OBRA: ¿CREACIÓN DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZA PRINCIPAL DEL SECTOR CHACAPATAC DEL CENTRO POBLADO DE COCHAO, DISTRITO DE CHAVÍN DE HUÁNTAR DE LA PROVINCIA DE HUARI DEL DEPARTAMENTO DE ÁNCASH¿, CON CÓDIGO ÚNICO DE I",
-      "oficial": {
-        "entidad": "MUNICIPALIDAD DISTRITAL DE CHAVIN DE HUANTAR",
-        "unidad": "No verificada",
-        "nomenclatura": "No publicada",
-        "tipo": "Consultoría de Obra",
-        "modalidad": "No verificada",
-        "region": "Áncash",
-        "sector": "publico",
-        "provincia": "huari",
-        "distrito": "No verificado",
-        "cierra": "2026-12-29",
-        "hora": null,
-        "cui": null,
-        "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contrataci%EF%BF%BDn-de-consultor%EF%BF%BDa-de-obra-para-la-supervisi%EF%BF%BDn-de-la-obra-%EF%BF%BDcreaci%EF%BF%BDn-del-servicios-de-espacios-p%EF%BF%BDblicos-urbanos-en-la-plaza-principal-del-sector-chacapatac-del-ce-lct653896.html",
-        "verificado": "2026-12-29"
-      },
-      "fuente_id": "registro:ancash",
-      "verificacion": "pendiente",
-      "estado_dato": "detectado",
-      "encaje": {
-        "afinidad": 11,
-        "distancia": 6,
-        "monto": 8,
-        "subcontrato": 11,
-        "competencia": 8,
-        "plazo": 3,
-        "requisitos": 0
-      },
-      "analisis": {
-        "resumen": "Consultoría",
-        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-        "rubros": [
-          "Consultoría"
-        ],
-        "via": "por verificar",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Confirmar fecha y hora de cierre en la fuente del comprador.",
-        "Comprobar experiencia, documentos, costos y plazo de ejecución."
-      ]
-    },
-    {
-      "id": "plcf9ebf53450962463175",
-      "titulo": "CONSULTORÍA DE OBRA PARA LA ELABORACIÓN DE EXPEDIENTE TÉCNICO PARA EL PROYECTO CONSTRUCCIÓN DE OBRAS EXTERIORES EN EL(LA) RESERVORIO N-26 DISTRITO DE CERRO COLORADO, PROVINCIA AREQUIPA, DEPARTAMENTO AREQUIPA - CONTRATACIÓN DE CONSULTORÍA DE OBRA PARA LA ELABORACIÓN DEL EXPEDIENTE TÉCNICO DEL PROYECTO: \"CONSTRUCCIÓN DE OBRAS EXTERIORES; EN EL (LA) RESERVORIO N-26 DISTRITO DE CERRO COLORADO, PROVINCIA AREQUIPA, DEPARTAMENTO AREQUIPA\" - CUI 2466109.",
-      "oficial": {
-        "entidad": "SERVICIO DE AGUA POTABLE Y ALCANTARILLADO DE AREQUIPA",
-        "unidad": "No verificada",
-        "nomenclatura": "No publicada",
-        "tipo": "SERVICIO DE AGUA POTABLE Y ALCANTARILLADO DE AREQUIPA",
-        "modalidad": "No verificada",
-        "region": "Arequipa",
-        "sector": "publico",
-        "provincia": "No verificada",
-        "distrito": "No verificado",
-        "cierra": "2026-12-29",
-        "hora": null,
-        "cui": null,
-        "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/consultor%EF%BF%BDa-de-obra-para-la-elaboraci%EF%BF%BDn-de-expediente-t%EF%BF%BDcnico-para-el-proyecto-construcci%EF%BF%BDn-de-obras-exteriores-en-el-la-reservorio-n-26-distrito-de-cerro-colorado-provin-lct654020.html",
-        "verificado": "2026-12-29"
-      },
-      "fuente_id": "registro:arequipa",
-      "verificacion": "pendiente",
-      "estado_dato": "detectado",
-      "encaje": {
-        "afinidad": 11,
-        "distancia": 4,
-        "monto": 6,
-        "subcontrato": 14,
-        "competencia": 7,
-        "plazo": 3,
-        "requisitos": 0
-      },
-      "analisis": {
-        "resumen": "Consultoría",
-        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-        "rubros": [
-          "Consultoría"
-        ],
-        "via": "por verificar",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Confirmar fecha y hora de cierre en la fuente del comprador.",
-        "Comprobar experiencia, documentos, costos y plazo de ejecución."
-      ]
-    },
-    {
-      "id": "cm121852",
-      "titulo": "Servicio de Desinstalación e Instalación de Equipos de Aire Acondicionado de la Sede Arequipa y Enap de la Autoridad Nacional del Servicio Civil",
-      "oficial": {
-        "entidad": "Autoridad Nacional del Servicio Civil",
-        "unidad": "No verificada",
-        "nomenclatura": "CM-712-2026-SERVIR",
-        "contrato": "121852",
-        "tipo": "Servicio",
-        "modalidad": "Contratación menor · por confirmar",
-        "region": "Lima",
-        "provincia": "LIMA",
-        "distrito": "LIMA",
-        "cierra": "2026-12-30",
-        "hora": null,
-        "cui": null,
-        "monto": null,
-        "sector": "publico",
-        "publicado": "2026-12-28",
-        "fuente": "LicitacionesPerú — contratos menores (agregador)",
-        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/121852/",
-        "verificado": "2026-12-29"
-      },
-      "fuente_id": "menores",
-      "verificacion": "pendiente",
-      "estado_dato": "detectado",
-      "encaje": {
-        "afinidad": 16,
-        "distancia": 4,
-        "monto": 4,
-        "subcontrato": 15,
-        "competencia": 9,
-        "plazo": 5,
-        "requisitos": 0
-      },
-      "analisis": {
-        "resumen": "Electromecánico",
-        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-        "rubros": [
-          "Electromecánico"
-        ],
-        "via": "por verificar",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Confirmar fecha y hora de cierre en la fuente del comprador.",
-        "Comprobar experiencia, documentos, costos y plazo de ejecución."
-      ]
-    },
-    {
-      "id": "pl1b497e838961f67828c6",
-      "titulo": "CONTRATACION DE LA EJECUCION DE LA IOARR: CONSTRUCCION DE LINEA DE CONDUCCION, PASE AEREO, MURO DE CONTENCION Y OBRAS DE ARTE; EN EL(LA) SISTEMA DE AGUA POTABLE RURAL EN LA LOCALIDAD DE CUCHOS DE CENTRO POBLADO DE SAN MIGUEL DEL DISTRITO DE PONTO, PR - CONTRATACION DE LA EJECUCION DE LA IOARR: CONSTRUCCION DE LINEA DE CONDUCCION, PASE AEREO, MURO DE CONTENCION Y OBRAS DE ARTE; EN EL(LA) SISTEMA DE AGUA POTABLE RURAL EN LA LOCALIDAD DE CUCHOS DE CENTRO POBLADO DE SAN MIGUEL DEL DISTRITO DE PONTO, PROVINCIA HUARI, DEPARTAMENTO ANCASH, CON CUI N° 273",
-      "oficial": {
-        "entidad": "MUNICIPALIDAD DISTRITAL DE PONTO",
-        "unidad": "No verificada",
-        "nomenclatura": "No publicada",
-        "tipo": "Obra",
-        "modalidad": "No verificada",
-        "region": "Áncash",
-        "sector": "publico",
-        "provincia": "huari",
-        "distrito": "No verificado",
-        "cierra": "2026-12-30",
-        "hora": null,
-        "cui": null,
-        "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contratacion-de-la-ejecucion-de-la-ioarr-construccion-de-linea-de-conduccion-pase-aereo-muro-de-contencion-y-obras-de-arte-en-el-la-sistema-de-agua-potable-rural-en-la-lo-lct654030.html",
-        "verificado": "2026-12-29"
-      },
-      "fuente_id": "registro:ancash",
-      "verificacion": "pendiente",
-      "estado_dato": "detectado",
-      "encaje": {
-        "afinidad": 7,
-        "distancia": 6,
-        "monto": 8,
-        "subcontrato": 12,
-        "competencia": 8,
-        "plazo": 5,
-        "requisitos": 0
-      },
-      "analisis": {
-        "resumen": "Infraestructura",
-        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-        "rubros": [
-          "Infraestructura"
-        ],
-        "via": "por verificar",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Confirmar fecha y hora de cierre en la fuente del comprador.",
-        "Comprobar experiencia, documentos, costos y plazo de ejecución."
-      ]
-    },
-    {
       "id": "plff2b6470f070f4204e21",
       "titulo": "tiene por objeto la contratación de para la Formulación del Estudio de Preinversión del proyecto ¿MEJORAMIENTO DEL SERVICIO DE ATENCIÓN DE SALUD BÁSICOS EN CENTRO DE SALUD TUMPA DISTRITO DE YUNGAY DE LA PROVINCIA DE YUNGAY DEL DEPARTAMENTO DE ANCASH",
       "oficial": {
@@ -401,7 +212,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/tiene-por-objeto-la-contrataci%EF%BF%BDn-de-para-la-formulaci%EF%BF%BDn-del-estudio-de-preinversi%EF%BF%BDn-del-proyecto-%EF%BF%BDmejoramiento-del-servicio-de-atenci%EF%BF%BDn-de-salud-b%EF%BF%BDsicos-en-centro-de-salu-lct654037.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -412,7 +223,7 @@
         "monto": 8,
         "subcontrato": 11,
         "competencia": 5,
-        "plazo": 5,
+        "plazo": 3,
         "requisitos": 0
       },
       "analisis": {
@@ -448,7 +259,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/tiene-por-objeto-la-contrataci%EF%BF%BDn-de-para-la-formulaci%EF%BF%BDn-del-estudio-de-preinversi%EF%BF%BDn-del-proyecto-%EF%BF%BDmejoramiento-y-ampliaci%EF%BF%BDn-del-servicio-de-atenci%EF%BF%BDn-de-salud-b%EF%BF%BDsicos-en-p-lct654038.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -459,7 +270,7 @@
         "monto": 8,
         "subcontrato": 11,
         "competencia": 5,
-        "plazo": 5,
+        "plazo": 3,
         "requisitos": 0
       },
       "analisis": {
@@ -495,7 +306,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/contrataci%EF%BF%BDn-de-consultor%EF%BF%BDa-de-obra-para-la-elaboraci%EF%BF%BDn-del-estudio-de-pre-inversi%EF%BF%BDn-del-proyecto-denominado-%EF%BF%BDmejoramiento-y-ampliaci%EF%BF%BDn-del-servicio-de-provisi%EF%BF%BDn-de-agua--lct654134.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -506,7 +317,7 @@
         "monto": 8,
         "subcontrato": 11,
         "competencia": 8,
-        "plazo": 5,
+        "plazo": 3,
         "requisitos": 0
       },
       "analisis": {
@@ -524,83 +335,38 @@
       ]
     },
     {
-      "id": "pl2c74244cbc91ed4b3f15",
-      "titulo": "\" CREACION DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EL SECTOR 2A DEL ASENTAMIENTO HUMANO ISIDORO BERROCAL CORONADO DEL DISTRITO DE CARAVELI DE LA PROVINCIA DE CARAVELI DEL DEPARTAMENTO DE AREQUIPA¿ CUI N°2609581¿, SUPERVISION DE OBRA - \" CREACION DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EL SECTOR 2A DEL ASENTAMIENTO HUMANO ISIDORO BERROCAL CORONADO DEL DISTRITO DE CARAVELI DE LA PROVINCIA DE CARAVELI DEL DEPARTAMENTO DE AREQUIPA¿ CUI N°2609581¿,",
+      "id": "cm122036",
+      "titulo": "Contratacion del Servicio de Un(a) Asistente Administrativo para la Uidad de Recursos Humanos del Hospital San Juan de Dios",
       "oficial": {
-        "entidad": "MUNICIPALIDAD PROVINCIAL DE CARAVELI",
+        "entidad": "Gobierno Regional de Ancash-salud Utes Caraz",
         "unidad": "No verificada",
-        "nomenclatura": "No publicada",
-        "tipo": "Consultoría de Obra",
-        "modalidad": "No verificada",
-        "region": "Arequipa",
-        "sector": "publico",
-        "provincia": "No verificada",
-        "distrito": "No verificado",
-        "cierra": "2026-12-30",
-        "hora": null,
-        "cui": null,
-        "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/-creacion-del-servicios-de-espacios-p%EF%BF%BDblicos-urbanos-en-el-sector-2a-del-asentamiento-humano-isidoro-berrocal-coronado-del-distrito-de-caraveli-de-la-provincia-de-caravel-lct654141.html",
-        "verificado": "2026-12-29"
-      },
-      "fuente_id": "registro:arequipa",
-      "verificacion": "pendiente",
-      "estado_dato": "detectado",
-      "encaje": {
-        "afinidad": 11,
-        "distancia": 4,
-        "monto": 8,
-        "subcontrato": 11,
-        "competencia": 7,
-        "plazo": 5,
-        "requisitos": 0
-      },
-      "analisis": {
-        "resumen": "Consultoría",
-        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
-        "rubros": [
-          "Consultoría"
-        ],
-        "via": "por verificar",
-        "certeza": "hipotesis"
-      },
-      "porverificar": [
-        "Confirmar fecha y hora de cierre en la fuente del comprador.",
-        "Comprobar experiencia, documentos, costos y plazo de ejecución."
-      ]
-    },
-    {
-      "id": "plff9c8b57bb94c7b3d5ef",
-      "titulo": "CONTRATACION DE LA EJECUCION DEL SERVICIO: MANTENIMIENTO DEL PARQUE EN EL A.H ALEJANDRO TOLEDO DEL DISTRITO DE NUEVO CHIMBOTE DE LA PROVINCIA DE SANTA DEL DEPARTAMENTO DE ANCASH",
-      "oficial": {
-        "entidad": "MUNICIPALIDAD DISTRITAL DE NUEVO CHIMBOTE",
-        "unidad": "No verificada",
-        "nomenclatura": "No publicada",
+        "nomenclatura": "CM-1273-2026-ASISTENTE ADMINISTRATIVO",
+        "contrato": "122036",
         "tipo": "Servicio",
-        "modalidad": "No verificada",
+        "modalidad": "Contratación menor · por confirmar",
         "region": "Áncash",
-        "sector": "publico",
-        "provincia": "santa",
-        "distrito": "No verificado",
+        "provincia": "HUAYLAS",
+        "distrito": "CARAZ",
         "cierra": "2026-12-31",
         "hora": null,
         "cui": null,
         "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contratacion-de-la-ejecucion-del-servicio-mantenimiento-del-parque-en-el-ah-alejandro-toledo-del-distrito-de-nuevo-chimbote-de-la-provincia-de-santa-del-departamento-de-a-lct654061.html",
-        "verificado": "2026-12-29"
+        "sector": "publico",
+        "publicado": "2026-12-30",
+        "fuente": "LicitacionesPerú — contratos menores (agregador)",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/122036/",
+        "verificado": "2026-12-30"
       },
-      "fuente_id": "registro:ancash",
+      "fuente_id": "menores",
       "verificacion": "pendiente",
       "estado_dato": "detectado",
       "encaje": {
         "afinidad": 7,
-        "distancia": 4,
-        "monto": 6,
-        "subcontrato": 14,
-        "competencia": 8,
-        "plazo": 8,
+        "distancia": 13,
+        "monto": 4,
+        "subcontrato": 15,
+        "competencia": 7,
+        "plazo": 5,
         "requisitos": 0
       },
       "analisis": {
@@ -618,36 +384,38 @@
       ]
     },
     {
-      "id": "pl3060131330bee09fb5b9",
-      "titulo": "EJECUCION DE SERVICIO: MANTENIMIENTO DE LA LOSA DEPORTIVA EN EL A.H. LAS FLORES - TANGAY, DISTRITO DE NUEVO CHIMBOTE - SANTA - ANCASH",
+      "id": "cm122033",
+      "titulo": "Contratacion del Servicio de Un(a) Cocinero(a) para Nutricion y Dietetica para Preparacion de Alimentos del Hospital San Juan de Dios Caraz",
       "oficial": {
-        "entidad": "MUNICIPALIDAD DISTRITAL DE NUEVO CHIMBOTE",
+        "entidad": "Gobierno Regional de Ancash-salud Utes Caraz",
         "unidad": "No verificada",
-        "nomenclatura": "No publicada",
+        "nomenclatura": "CM-1272-2026-COCINERO(A) NUTRICIÓN",
+        "contrato": "122033",
         "tipo": "Servicio",
-        "modalidad": "No verificada",
+        "modalidad": "Contratación menor · por confirmar",
         "region": "Áncash",
-        "sector": "publico",
-        "provincia": "santa",
-        "distrito": "No verificado",
+        "provincia": "HUAYLAS",
+        "distrito": "CARAZ",
         "cierra": "2026-12-31",
         "hora": null,
         "cui": null,
         "monto": null,
-        "fuente": "PerúLicitaciones",
-        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/ejecucion-de-servicio-mantenimiento-de-la-losa-deportiva-en-el-ah-las-flores-tangay-distrito-de-nuevo-chimbote-santa-ancash-lct653462.html",
-        "verificado": "2026-12-29"
+        "sector": "publico",
+        "publicado": "2026-12-30",
+        "fuente": "LicitacionesPerú — contratos menores (agregador)",
+        "fuente_url": "https://licitacionesperu.pe/contrataciones-menores/122033/",
+        "verificado": "2026-12-30"
       },
-      "fuente_id": "registro:ancash",
+      "fuente_id": "menores",
       "verificacion": "pendiente",
       "estado_dato": "detectado",
       "encaje": {
         "afinidad": 7,
-        "distancia": 4,
-        "monto": 6,
-        "subcontrato": 14,
-        "competencia": 8,
-        "plazo": 8,
+        "distancia": 13,
+        "monto": 4,
+        "subcontrato": 15,
+        "competencia": 7,
+        "plazo": 5,
         "requisitos": 0
       },
       "analisis": {
@@ -683,7 +451,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/equipo-video-nasolaringofibroscopio-adquisici%EF%BF%BDn-de-equipo-de-video-nasolaringofibroscopio-para-el-servicio-de-consulta-externa-otorrinolaringolog%EF%BF%BDa-del-hospital-iii-goyen-lct654116.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -694,7 +462,7 @@
         "monto": 6,
         "subcontrato": 12,
         "competencia": 7,
-        "plazo": 8,
+        "plazo": 5,
         "requisitos": 0
       },
       "analisis": {
@@ -731,7 +499,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contrataci%EF%BF%BDn-de-bienes-para-la-adquisici%EF%BF%BDn-de-equipos-para-el-laboratorio-de-tecnolog%EF%BF%BDa-de-alimentos-luis-pasteur-2do-piso-de-la-escuela-de-ingenieria-de-industrias-alime-lct653619.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -778,7 +546,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/item-paquete-n%EF%BF%BD-01-adquisici%EF%BF%BDn-de-reactivos-de-inmunoserolog%EF%BF%BDa-infecciosa-que-incluya-equipo-en-la-modalidad-comodato-para-el-servicio-de-banco-de-sangre-del-departamento-lct653401.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -825,7 +593,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contrataci%EF%BF%BDn-del-servicio-de-lavanderia-hospitalaria-clasificacion-lavado-planchado-costura-y-empaquetado-de-ropa-hospitalaria-para-el-hospital-san-juan-de-dios-de-caraz-lct654090.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -872,7 +640,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/contratacion-de-servicios-de-consultoria-para-la-elaboracion-del-expediente-tecnico-de-la-obra-proyecto-de-inversion-mejoramiento-del-servicio-de-educaci%EF%BF%BDn-primaria-y-ser-lct654128.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -919,7 +687,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/contrataci%EF%BF%BDn-del-servicio-de-consultor%EF%BF%BDa-para-la-elaboraci%EF%BF%BDn-del-expediente-t%EF%BF%BDcnico-de-la-obra-proyecto-de-inversi%EF%BF%BDn-creaci%EF%BF%BDn-del-servicio-de-residencia-y-atenci%EF%BF%BDn-a-adul-lct654129.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -966,7 +734,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/consultor%EF%BF%BDa-de-obra-para-la-supervisi%EF%BF%BDn-de-la-ejecuci%EF%BF%BDn-de-obra-para-el-proyecto-instalacion-de-los-servicios-de-alcantarillado-en-la-calle-primavera-y-avenida-caracas-di-lct654143.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1014,7 +782,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contrataci%EF%BF%BDn-del-servicio-de-consultor%EF%BF%BDa-de-obra-para-la-supervision-de-la-obra-%EF%BF%BDmejoramiento-del-servicio-de-provisi%EF%BF%BDn-de-agua-para-riego-en-los-sectores-de-chuchuramras-lct654098.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -1025,7 +793,7 @@
         "monto": 8,
         "subcontrato": 11,
         "competencia": 8,
-        "plazo": 15,
+        "plazo": 12,
         "requisitos": 0
       },
       "analisis": {
@@ -1061,7 +829,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/ejecuci%EF%BF%BDn-de-obra-ampliaci%EF%BF%BDn-del-servicio-de-suministro-el%EF%BF%BDctrico-domiciliario-en-zonas-urbanas-en-el-periodo-2024-1-en-5-asentamientos-humanos-dentro-de-la-concesi%EF%BF%BDn-de--lct654146.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1072,7 +840,7 @@
         "monto": 8,
         "subcontrato": 12,
         "competencia": 7,
-        "plazo": 15,
+        "plazo": 12,
         "requisitos": 0
       },
       "analisis": {
@@ -1108,7 +876,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/contratacion-del-seguro-vehicular-todo-riesgo-para-el-parque-automotor-de-la-universidad-nacional-de-san-agustin-de-arequipa-lct654165.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1119,7 +887,7 @@
         "monto": 6,
         "subcontrato": 14,
         "competencia": 7,
-        "plazo": 15,
+        "plazo": 12,
         "requisitos": 0
       },
       "analisis": {
@@ -1127,6 +895,100 @@
         "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
         "rubros": [
           "Electromecánico"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    },
+    {
+      "id": "plbe50226df049b1f06bb9",
+      "titulo": "MANTENIMIENTO DE LAS CALLES INTERNAS DE LA URBANIZACIÓN SANTA ROSA DE LIMA 1, 2 Y URBANIZACIÓN VILLA EL SOL DEL DISTRITO DE CERRO COLORADO, PROVINCIA DE AREQUIPA, REGIÓN AREQUIPA.",
+      "oficial": {
+        "entidad": "MUNICIPALIDAD DISTRITAL DE CERRO COLORADO",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Servicio",
+        "modalidad": "No verificada",
+        "region": "Arequipa",
+        "sector": "publico",
+        "provincia": "santa",
+        "distrito": "No verificado",
+        "cierra": "2027-01-06",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/mantenimiento-de-las-calles-internas-de-la-urbanizaci%EF%BF%BDn-santa-rosa-de-lima-1-2-y-urbanizaci%EF%BF%BDn-villa-el-sol-del-distrito-de-cerro-colorado-provincia-de-arequipa-regi%EF%BF%BDn-are-lct653670.html",
+        "verificado": "2026-12-30"
+      },
+      "fuente_id": "registro:arequipa",
+      "verificacion": "pendiente",
+      "estado_dato": "detectado",
+      "encaje": {
+        "afinidad": 7,
+        "distancia": 4,
+        "monto": 6,
+        "subcontrato": 14,
+        "competencia": 8,
+        "plazo": 12,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Infraestructura",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Infraestructura"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    },
+    {
+      "id": "ple70b334e1ae2209a845e",
+      "titulo": "CONTRATACION DEL SERVICIO DE CONFECCION E INSTALACION DE ESTRUCTURAS DE MADERA PARA LA OBRA: ¿REPARACIÓN DE AMBIENTE DE RECREACIÓN ACTIVA, ESPACIO DE RECREACIÓN PASIVA, CERCO PERIMÉTRICO Y CAMINO PEATONAL; ADEMÁS DE OTROS ACTIVOS EN EL (LA) PARQUE LO - CONTRATACION DEL SERVICIO DE CONFECCION E INSTALACION DE ESTRUCTURAS DE MADERA PARA LA OBRA: ¿REPARACIÓN DE AMBIENTE DE RECREACIÓN ACTIVA, ESPACIO DE RECREACIÓN PASIVA, CERCO PERIMÉTRICO Y CAMINO PEATONAL; ADEMÁS DE OTROS ACTIVOS EN EL (LA) PARQUE LOS ÁNGELES (PARQUE DE LOS DINOSAURIOS) DISTRITO DE",
+      "oficial": {
+        "entidad": "MUNICIPALIDAD PROVINCIAL DE ISLAY - MOLLENDO",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Servicio",
+        "modalidad": "No verificada",
+        "region": "Arequipa",
+        "sector": "publico",
+        "provincia": "No verificada",
+        "distrito": "No verificado",
+        "cierra": "2027-01-08",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/contratacion-del-servicio-de-confeccion-e-instalacion-de-estructuras-de-madera-para-la-obra-%EF%BF%BDreparaci%EF%BF%BDn-de-ambiente-de-recreaci%EF%BF%BDn-activa-espacio-de-recreaci%EF%BF%BDn-pasiva-cerc-lct654174.html",
+        "verificado": "2026-12-30"
+      },
+      "fuente_id": "registro:arequipa",
+      "verificacion": "pendiente",
+      "estado_dato": "detectado",
+      "encaje": {
+        "afinidad": 7,
+        "distancia": 4,
+        "monto": 6,
+        "subcontrato": 14,
+        "competencia": 7,
+        "plazo": 15,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Infraestructura",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Infraestructura"
         ],
         "via": "por verificar",
         "certeza": "hipotesis"
@@ -1155,7 +1017,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/de-adquisici%EF%BF%BDn-de-uniforme-institucional-para-el-personal-asistencial-del-hospital-iii-goyeneche-adquisici%EF%BF%BDn-de-uniforme-institucional-para-el-personal-asistencial-del-ho-lct654117.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1166,6 +1028,53 @@
         "monto": 6,
         "subcontrato": 12,
         "competencia": 7,
+        "plazo": 15,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Infraestructura",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Infraestructura"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    },
+    {
+      "id": "pl2279b138980477b6583f",
+      "titulo": "CONSTRUCCION DE RESERVORIO; EN EL(LA) SERVICIO DE AGUA POTABLE RURAL EN EL CENTRO POBLADO OLIVAR ALTO, DISTRITO DE BUENA VISTA ALTA, PROVINCIA CASMA, DEPARTAMENTO ANCASH con CUI 2702749",
+      "oficial": {
+        "entidad": "MUNICIPALIDAD DISTRITAL DE BUENAVISTA ALTA",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Obra",
+        "modalidad": "No verificada",
+        "region": "Áncash",
+        "sector": "publico",
+        "provincia": "casma",
+        "distrito": "No verificado",
+        "cierra": "2027-01-11",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/construccion-de-reservorio-en-el-la-servicio-de-agua-potable-rural-en-el-centro-poblado-olivar-alto-distrito-de-buena-vista-alta-provincia-casma-departamento-ancash-con-c-lct654168.html",
+        "verificado": "2026-12-30"
+      },
+      "fuente_id": "registro:ancash",
+      "verificacion": "pendiente",
+      "estado_dato": "detectado",
+      "encaje": {
+        "afinidad": 7,
+        "distancia": 3,
+        "monto": 8,
+        "subcontrato": 12,
+        "competencia": 8,
         "plazo": 15,
         "requisitos": 0
       },
@@ -1202,7 +1111,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/contrataci%EF%BF%BDn-para-la-ejecuci%EF%BF%BDn-de-la-obra-ampliacion-del-servicio-de-suministro-el%EF%BF%BDctrico-domiciliario-en-zonas-urbanas-en-el-periodo-2024-2-en-05-asentamientos-humanos-d-lct653783.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1249,7 +1158,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/servicio-de-hidrolavado-en-caliente-de-aisladores-de-lineas-a%EF%BF%BDreas-de-distribuci%EF%BF%BDn-l%EF%BF%BDneas-a%EF%BF%BDreas-de-transmisi%EF%BF%BDn-y-subestaciones-electricas-de-transmisi%EF%BF%BDn-lct653966.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1296,7 +1205,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/ejecuci%EF%BF%BDn-de-obra-ampliacion-del-servicio-de-suministro-electrico-domiciliario-en-zonas-urbanas-en-05-asentamientos-humanos-dentro-de-la-concesion-de-seal-ed2501-distrito-lct653965.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1343,7 +1252,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/elaboraci%EF%BF%BDn-expediente-t%EF%BF%BDcnico-de-obra-mejoramiento-del-servicio-de-movilidad-urbana-en-v%EF%BF%BDas-auxiliares-de-la-ruta-pe-34a-del-tramo-comprendido-desde-puente-a%EF%BF%BDashuayco-ha-lct653946.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1390,7 +1299,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/lote-1-postes-cac-de-media-tension-suministro-de-postes-de-concreto-armado-centrifugado-con-aditivos-lct653995.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1401,7 +1310,7 @@
         "monto": 6,
         "subcontrato": 12,
         "competencia": 7,
-        "plazo": 13,
+        "plazo": 15,
         "requisitos": 0
       },
       "analisis": {
@@ -1437,7 +1346,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/lote-2-postes-cac-de-baja-tension-suministro-de-postes-de-concreto-armado-centrifugado-con-aditivos-lct653996.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1448,7 +1357,7 @@
         "monto": 6,
         "subcontrato": 12,
         "competencia": 7,
-        "plazo": 13,
+        "plazo": 15,
         "requisitos": 0
       },
       "analisis": {
@@ -1484,7 +1393,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/uniforme-para-profesionales-de-la-salud-adquisici%EF%BF%BDn-de-uniforme-para-el-personal-del-hospital-regional-honorio-delgado-a%EF%BF%BDo-2026-lct654010.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1531,7 +1440,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/uniforme-para-t%EF%BF%BDcnicos-auxiliares-asistentes-entre-otros-de-la-salud-adquisici%EF%BF%BDn-de-uniforme-para-el-personal-del-hospital-regional-honorio-delgado-a%EF%BF%BDo-2026-lct654011.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1578,7 +1487,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/uniforme-para-personal-administrativo-adquisici%EF%BF%BDn-de-uniforme-para-el-personal-del-hospital-regional-honorio-delgado-a%EF%BF%BDo-2026-lct654012.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1625,7 +1534,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/equipos-de-maniobra-para-sectorizar-redes-de-media-tensi%EF%BF%BDn-ante-fallas-por-eventos-climatol%EF%BF%BDgicos-lct653994.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1672,7 +1581,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/item-2-servicio-de-implementaci%EF%BF%BDn-de-sistemas-de-puestas-a-tierra-arequipa-y-zonales-servicio-de-medicion-instalacion-mantenimiento-y-actualizacion-de-sistemas-de-puesta--lct653968.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1721,7 +1630,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/item-1-servicio-de-implementaci%EF%BF%BDn-de-sistemas-de-puestas-a-tierra-arequipa-y-zonales-servicio-de-medicion-instalacion-mantenimiento-y-actualizacion-de-sistemas-de-puesta--lct653969.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1770,7 +1679,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/adquisici%EF%BF%BDn-de-reactivo-para-hematologia-hemograma-automatizado-diferencial-de-5-estirpes-con-equipo-en-cesi%EF%BF%BDn-de-uso-adquisici%EF%BF%BDn-de-reactivos-de-hematolog%EF%BF%BDa-inmunobioqu%EF%BF%BD-lct654087.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -1817,7 +1726,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/adquisici%EF%BF%BDn-de-reactivos-para-inmunobioqu%EF%BF%BDmica-automatizada-con-equipo-en-cesi%EF%BF%BDn-de-uso-adquisici%EF%BF%BDn-de-reactivos-de-hematolog%EF%BF%BDa-inmunobioqu%EF%BF%BDmica-e-inmunoserologia-automat-lct654088.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -1864,7 +1773,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/adquisici%EF%BF%BDn-de-reactivos-para-inmunoserolog%EF%BF%BDa-tamizaje-de-donantes-de-sangre-con-equipo-en-cesi%EF%BF%BDn-de-uso-adquisici%EF%BF%BDn-de-reactivos-de-hematolog%EF%BF%BDa-inmunobioqu%EF%BF%BDmica-e-inmuno-lct654089.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -1911,7 +1820,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/suministro-de-tableros-de-distribuci%EF%BF%BDn-lct654148.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:arequipa",
       "verificacion": "pendiente",
@@ -1958,7 +1867,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/generador-el%EF%BF%BDctrico-pef-campos-el%EF%BF%BDctricos-adquisici%EF%BF%BDn-de-equipos-de-laboratorio-del-proyecto-fondos-concursables-calidad-de-jugos-funcionales-conservados-mediante-campos--lct654103.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2006,7 +1915,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/digestor-por-microondas-adquisici%EF%BF%BDn-de-equipos-de-laboratorio-del-proyecto-fondos-concursables-calidad-de-jugos-funcionales-conservados-mediante-campos-el%EF%BF%BDctricos-pulsado-lct654104.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2054,7 +1963,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/espectrofot%EF%BF%BDmetro-infrarojo-adquisici%EF%BF%BDn-de-equipos-de-laboratorio-del-proyecto-fondos-concursables-calidad-de-jugos-funcionales-conservados-mediante-campos-el%EF%BF%BDctricos-pul-lct654105.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2102,7 +2011,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/equipos-de-laboratorio-tipo-a-adquisici%EF%BF%BDn-de-equipos-de-laboratorio-del-proyecto-fondos-concursables-calidad-de-jugos-funcionales-conservados-mediante-campos-el%EF%BF%BDctricos-p-lct654106.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2150,7 +2059,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/equipos-de-laboratorio-tipo-b-adquisici%EF%BF%BDn-de-equipos-de-laboratorio-del-proyecto-fondos-concursables-calidad-de-jugos-funcionales-conservados-mediante-campos-el%EF%BF%BDctricos-p-lct654107.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2198,7 +2107,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/lector-de-microplaca-multimodal-adquisici%EF%BF%BDn-de-equipos-de-laboratorio-del-proyecto-fondos-concursables-calidad-de-jugos-funcionales-conservados-mediante-campos-el%EF%BF%BDctricos-lct654108.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2246,7 +2155,7 @@
         "monto": null,
         "fuente": "PerúLicitaciones",
         "fuente_url": "https://www.perulicitaciones.com/departamento/ancash/contrataci%EF%BF%BDn-de-servicio-integral-de-limpieza-desinfecci%EF%BF%BDn-y-control-sanitario-de-plagas-en-las-instalaciones-internas-y-externas-del-hospital-de-apoyo-yungay-contrataci%EF%BF%BD-lct654102.html",
-        "verificado": "2026-12-29"
+        "verificado": "2026-12-30"
       },
       "fuente_id": "registro:ancash",
       "verificacion": "pendiente",
@@ -2265,6 +2174,100 @@
         "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
         "rubros": [
           "Infraestructura"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    },
+    {
+      "id": "ple83ff9b18cc93784c09e",
+      "titulo": "GASES MEDICINALES - ADQUISICIÓN DE GASES MEDICINALES PARA EL HOSPITAL III REGIONAL HONORIO DELGADO ESPINOZA",
+      "oficial": {
+        "entidad": "GOBIERNO REGIONAL DE AREQUIPA-HOSPITAL REGIONAL HONORIO DELGADO",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Bien",
+        "modalidad": "No verificada",
+        "region": "Arequipa",
+        "sector": "publico",
+        "provincia": "No verificada",
+        "distrito": "No verificado",
+        "cierra": "2027-01-29",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/gases-medicinales-adquisici%EF%BF%BDn-de-gases-medicinales-para-el-hospital-iii-regional-honorio-delgado-espinoza-lct654172.html",
+        "verificado": "2026-12-30"
+      },
+      "fuente_id": "registro:arequipa",
+      "verificacion": "pendiente",
+      "estado_dato": "detectado",
+      "encaje": {
+        "afinidad": 7,
+        "distancia": 4,
+        "monto": 6,
+        "subcontrato": 12,
+        "competencia": 7,
+        "plazo": 13,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Infraestructura",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Infraestructura"
+        ],
+        "via": "por verificar",
+        "certeza": "hipotesis"
+      },
+      "porverificar": [
+        "Confirmar fecha y hora de cierre en la fuente del comprador.",
+        "Comprobar experiencia, documentos, costos y plazo de ejecución."
+      ]
+    },
+    {
+      "id": "pl8c9af8725673c460d126",
+      "titulo": "SUPERVISIÓN DE LA OBRA: AMPLIACIÓN DEL SERVICIO DE SUMINISTRO ELÉCTRICO DOMICILIARIO EN ZONAS URBANAS EN EL PERIODO 2024-1, EN 5 ASENTAMIENTOS HUMANOS DENTRO DE LA CONCESIÓN DE SEAL, DISTRITO DE AREQUIPA DE LA PROVINCIA DE AREQUIPA DEL DEPARTAMENTO D - SUPERVISIÓN DE LA OBRA: AMPLIACIÓN DEL SERVICIO DE SUMINISTRO ELÉCTRICO DOMICILIARIO EN ZONAS URBANAS EN EL PERIODO 2024-1, EN 5 ASENTAMIENTOS HUMANOS DENTRO DE LA CONCESIÓN DE SEAL, DISTRITO DE AREQUIPA DE LA PROVINCIA DE AREQUIPA DEL DEPARTAMENTO DE AREQUIPA",
+      "oficial": {
+        "entidad": "No verificada",
+        "unidad": "No verificada",
+        "nomenclatura": "No publicada",
+        "tipo": "Consultoría de Obra",
+        "modalidad": "No verificada",
+        "region": "Arequipa",
+        "sector": "publico",
+        "provincia": "No verificada",
+        "distrito": "No verificado",
+        "cierra": "2027-01-29",
+        "hora": null,
+        "cui": null,
+        "monto": null,
+        "fuente": "PerúLicitaciones",
+        "fuente_url": "https://www.perulicitaciones.com/departamento/arequipa/supervisi%EF%BF%BDn-de-la-obra-ampliaci%EF%BF%BDn-del-servicio-de-suministro-el%EF%BF%BDctrico-domiciliario-en-zonas-urbanas-en-el-periodo-2024-1-en-5-asentamientos-humanos-dentro-de-la-concesi%EF%BF%BD-lct654178.html",
+        "verificado": "2026-12-30"
+      },
+      "fuente_id": "registro:arequipa",
+      "verificacion": "pendiente",
+      "estado_dato": "detectado",
+      "encaje": {
+        "afinidad": 17,
+        "distancia": 4,
+        "monto": 8,
+        "subcontrato": 11,
+        "competencia": 7,
+        "plazo": 13,
+        "requisitos": 0
+      },
+      "analisis": {
+        "resumen": "Eléctrico",
+        "detalle": "Detectado en un agregador. Confirmar alcance, vigencia y requisitos en el comprador.",
+        "rubros": [
+          "Eléctrico"
         ],
         "via": "por verificar",
         "certeza": "hipotesis"
@@ -2393,21 +2396,21 @@
     ]
   },
   "diagnostico": {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuentes": [
       {
         "fuente": "LicitacionesPerú — contratos menores",
         "estado": "FALLÓ",
-        "fichas_fallidas": 6,
-        "fichas_leidas": 28,
-        "coincidencias_regiones": 11,
+        "fichas_fallidas": 13,
+        "fichas_leidas": 27,
+        "coincidencias_regiones": 4,
         "id": "menores"
       },
       {
         "fuente": "PerúLicitaciones — Áncash",
         "estado": "ok",
-        "filas_leidas": 52,
-        "vigentes": 48,
+        "filas_leidas": 49,
+        "vigentes": 44,
         "id": "registro:ancash"
       },
       {
@@ -2420,13 +2423,13 @@
         "fuente": "PerúLicitaciones — Arequipa",
         "estado": "ok",
         "filas_leidas": 82,
-        "vigentes": 71,
+        "vigentes": 75,
         "id": "registro:arequipa"
       },
       {
         "fuente": "PerúContrata — Arequipa",
         "estado": "ok",
-        "vigentes": 4,
+        "vigentes": 5,
         "id": "perucontrata:arequipa"
       },
       {
@@ -2439,7 +2442,7 @@
       {
         "fuente": "PerúContrata — Lima",
         "estado": "ok",
-        "vigentes": 2,
+        "vigentes": 3,
         "id": "perucontrata:lima"
       },
       {
@@ -2452,7 +2455,7 @@
     "publicado": true,
     "total": 46,
     "fuentes_caidas": 1,
-    "conservadas": 0,
+    "conservadas": 1,
     "limitaciones": [
       "Una detección requiere confirmar vigencia y requisitos en el comprador.",
       "Las pistas web no tienen cierre confirmado y se conservan hasta 14 días."
